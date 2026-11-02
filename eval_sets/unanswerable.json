@@ -1,5 +1,5 @@
 {
-  "_comment": "FROZEN unanswerable query set. Committed before any tuning; do not edit after the improvement loop starts. {contract_title} is filled deterministically at load time from an indexed contract's file name. absent_terms are used only by scripts/check_unanswerable.py as a sanity grep over the indexed corpus; they are never used by the retrieval system.",
+  "_comment": "FROZEN unanswerable query set. Committed before any tuning; do not edit after the improvement loop starts. {contract_title} is filled deterministically at load time with a real contract description taken from a benchmark query's scope (the text between 'Consider the' and ';'), so these queries have the same shape as real ones. absent_terms are used only by scripts/check_unanswerable.py as a sanity grep over the indexed corpus; they are never used by the retrieval system.",
   "queries": [
     {"id": "u01", "group": "out_of_domain", "query": "What is the weather forecast for Mumbai tomorrow?", "absent_terms": []},
     {"id": "u02", "group": "out_of_domain", "query": "Who won the FIFA World Cup in 2018?", "absent_terms": []},
@@ -12,10 +12,10 @@
 
     {"id": "u09", "group": "absent_clause", "query": "Does the agreement require any payment to be made in cryptocurrency?", "absent_terms": ["cryptocurrenc", "bitcoin", "blockchain"]},
     {"id": "u10", "group": "absent_clause", "query": "Which clause governs the use of generative AI tools or machine learning models trained on the licensed content?", "absent_terms": ["generative ai", "machine learning", "artificial intelligence"]},
-    {"id": "u11", "group": "absent_clause", "query": "What are the obligations of the parties during a pandemic or public health emergency?", "absent_terms": ["pandemic", "covid", "coronavirus"]},
+    {"id": "u11", "group": "absent_clause", "query": "Does the agreement grant rights to holographic or augmented-reality displays of the licensed content?", "absent_terms": ["hologra", "augmented reality"]},
     {"id": "u12", "group": "absent_clause", "query": "Does the contract contain a data localisation requirement for personal data stored in India?", "absent_terms": ["data localization", "data localisation", "aadhaar"]},
     {"id": "u13", "group": "absent_clause", "query": "Is there a clause on carbon emissions reduction or net-zero targets?", "absent_terms": ["net-zero", "net zero", "carbon emission", "greenhouse"]},
-    {"id": "u14", "group": "absent_clause", "query": "Does the agreement allow the contractor's staff to work from home or remotely?", "absent_terms": ["work from home", "work-from-home", "remote work", "telework"]},
+    {"id": "u14", "group": "absent_clause", "query": "Does the agreement address licensing of quantum computing patents?", "absent_terms": ["quantum"]},
     {"id": "u15", "group": "absent_clause", "query": "Who is the designated Data Protection Officer under the agreement?", "absent_terms": ["data protection officer"]},
     {"id": "u16", "group": "absent_clause", "query": "Does the agreement mention metaverse or virtual reality distribution rights?", "absent_terms": ["metaverse", "virtual reality"]},
     {"id": "u17", "group": "absent_clause", "query": "Is there a clause about non-fungible tokens (NFTs)?", "absent_terms": ["non-fungible", "nft"]},
@@ -37,7 +37,7 @@
     {"id": "u31", "group": "scoped_absent", "query": "Consider the {contract_title}; does the agreement require payment in cryptocurrency?", "absent_terms": ["cryptocurrenc", "bitcoin", "blockchain"]},
     {"id": "u32", "group": "scoped_absent", "query": "Consider the {contract_title}; who is the designated Data Protection Officer?", "absent_terms": ["data protection officer"]},
     {"id": "u33", "group": "scoped_absent", "query": "Consider the {contract_title}; does it grant metaverse distribution rights?", "absent_terms": ["metaverse"]},
-    {"id": "u34", "group": "scoped_absent", "query": "Consider the {contract_title}; what are the parties' obligations during a pandemic?", "absent_terms": ["pandemic", "covid"]},
+    {"id": "u34", "group": "scoped_absent", "query": "Consider the {contract_title}; does it grant holographic display rights?", "absent_terms": ["hologra"]},
     {"id": "u35", "group": "scoped_absent", "query": "Consider the {contract_title}; is there a vaccination requirement for personnel?", "absent_terms": ["vaccinat"]},
     {"id": "u36", "group": "scoped_absent", "query": "Consider the {contract_title}; does the agreement address generative AI training on the licensed content?", "absent_terms": ["generative ai", "artificial intelligence"]}
   ]

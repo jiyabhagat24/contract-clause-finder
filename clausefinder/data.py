@@ -7,8 +7,11 @@ from __future__ import annotations
 import hashlib
 import json
 import random
+import re
 from dataclasses import dataclass, field
 from pathlib import Path
+
+from .textproc import split_query
 
 
 # --- functions given in the brief (kept verbatim) -----------------------------------------
@@ -99,16 +102,28 @@ def title_from_doc_id(doc_id: str) -> str:
     return Path(doc_id).stem.replace("_", " ")
 
 
-def load_unanswerable(path: str | Path, doc_ids: list[str]) -> list[Query]:
+def real_scopes(answerable: list[Query]) -> list[str]:
+    """Contract descriptions taken from real benchmark queries ("Amendment No. 3 to X Agreement between A and B"),
+    without the leading "Consider the". Used only to make unanswerable queries look like real ones."""
+    seen = set()
+    for q in answerable:
+        scope, _ = split_query(q.text)
+        scope = re.sub(r"^\s*consider(\s+the)?\s+", "", scope, flags=re.I).strip()
+        if scope:
+            seen.add(scope)
+    return sorted(seen)
+
+
+def load_unanswerable(path: str | Path, doc_ids: list[str], scopes: list[str] | None = None) -> list[Query]:
     items = json.loads(Path(path).read_text(encoding="utf-8"))["queries"]
-    ids = sorted(doc_ids)
+    pool = scopes or [title_from_doc_id(d) for d in sorted(doc_ids)]
     out = []
     for it in items:
         raw = it["query"]
         text = raw
         if "{contract_title}" in raw:
             h = int(hashlib.sha256(raw.encode("utf-8")).hexdigest(), 16)
-            text = raw.replace("{contract_title}", title_from_doc_id(ids[h % len(ids)]))
+            text = raw.replace("{contract_title}", pool[h % len(pool)])
         out.append(Query(it["id"], text, [], False, assign_split(raw), it.get("group", "unanswerable"), raw))
     return out
 
@@ -125,7 +140,7 @@ def load_dataset(cfg: dict, validate: bool = True) -> Dataset:
         answerable.append(Query(f"b{i:04d}", t["query"], spans, True, assign_split(t["query"])))
     doc_ids = sorted({s.doc_id for q in answerable for s in q.spans})
     docs = {did: read_doc(resolve_doc_path(corpus_root, did)) for did in doc_ids}
-    unans = load_unanswerable(d["unanswerable"], doc_ids)
+    unans = load_unanswerable(d["unanswerable"], doc_ids, real_scopes(answerable))
     ds = Dataset(docs, answerable, unans)
     if validate:
         ds.meta["span_check"] = validate_spans(ds)

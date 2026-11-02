@@ -58,3 +58,13 @@ def test_unanswerable_placeholder_is_filled_and_deterministic(ds):
     assert scoped and all("{contract_title}" not in q.text for q in scoped)
     assert all("{contract_title}" in q.raw for q in scoped)
     assert all(q.split == assign_split(q.raw) for q in scoped)
+
+
+def test_scoped_unanswerable_reuses_real_benchmark_scopes(ds):
+    from clausefinder.data import real_scopes
+    scopes = set(real_scopes(ds.answerable))
+    scoped = [q for q in ds.unanswerable if q.group == "scoped_absent"]
+    assert scoped
+    for q in scoped:
+        scope = q.text.split(";")[0].replace("Consider the ", "", 1)
+        assert scope in scopes
