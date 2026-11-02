@@ -1,0 +1,29 @@
+# Objective and acceptance rules for the self-improvement loop (clausefinder/improve.py).
+#
+# PRIMARY: char-level recall@5 on train answerable queries.
+#   Why: the product question is "did we surface the clause that answers this?". Recall@5 is the share
+#   of the answer text a lawyer would see in the top 5 results.
+# GUARDRAILS (must not get meaningfully worse):
+#   precision@5 (relative): recall alone is gameable by returning huge chunks.
+#   correct_abstention_rate: refusing unanswerable questions is a requirement, not a nice-to-have.
+#   wrongful_abstention_rate: refusing answerable questions is the opposite failure.
+objective:
+  primary: recall@5
+guardrails:
+  - {metric: precision@5, kind: drop_rel, tol: 0.15}
+  - {metric: correct_abstention_rate, kind: drop_abs, tol: 0.05}
+  - {metric: wrongful_abstention_rate, kind: rise_abs, tol: 0.03}
+# A candidate is accepted only if ALL hold:
+#   1. mean per-query gain in the primary metric >= min_delta
+#   2. paired bootstrap over train queries: P(gain > 0) >= min_prob   (guards against noise on ~130 queries)
+#   3. every guardrail holds
+#   4. (secondary route, because abstention settings never change the ranking and so can never move the
+#      primary metric) primary within +/- min_delta AND the secondary metric gains >= min_gain AND guardrails hold
+accept:
+  min_delta: 0.005
+  min_prob: 0.80
+  bootstrap: 2000
+  secondary: {metric: correct_abstention_rate, min_gain: 0.05}
+iterations: 12
+proposers: [rule, coordinate]   # add "llm" (and set llm.provider in the baseline config) to let an LLM propose too
+seed: 0
