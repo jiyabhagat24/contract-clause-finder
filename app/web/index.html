@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clause Finder</title>
+<style>
+:root{--ink:#14213d;--muted:#5b6478;--line:#e4e8f0;--brand:#2f5bea;--brand2:#7b4dff;--ok:#127a4b;--warn:#a15c00;--bad:#b3261e;--bg:#f6f8fc;--card:#ffffff;--mark:#fff3b0}
+@media (prefers-color-scheme: dark){:root{--ink:#e8ecf6;--muted:#9aa4bd;--line:#2a3350;--bg:#0f1426;--card:#171d35;--ok:#4fd18b;--warn:#f0b35a;--bad:#ff8a80;--mark:#5c4a00}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.wrap{max-width:1040px;margin:0 auto;padding:16px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:6px 0 16px}
+.logo{font-weight:800;font-size:1.15rem;letter-spacing:-.01em}
+.logo span{background:linear-gradient(90deg,var(--brand),var(--brand2));-webkit-background-clip:text;background-clip:text;color:transparent}
+nav small{color:var(--muted)}
+.hero{text-align:center;padding:36px 16px 24px;border-radius:20px;border:1px solid var(--line);background:radial-gradient(1000px 260px at 50% -10%,rgba(47,91,234,.15),transparent),var(--card)}
+.hero h1{font-size:clamp(1.7rem,4.5vw,2.5rem);line-height:1.12;letter-spacing:-.03em;margin:.2rem 0 .6rem}
+.hero p{color:var(--muted);max-width:640px;margin:0 auto}
+.trust{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:16px}
+.pill{font-size:.8rem;border:1px solid var(--line);border-radius:999px;padding:4px 12px;color:var(--muted);background:var(--bg);display:inline-block}
+.label{font-size:.76rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:600;margin:20px 0 8px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:6px 14px;font-size:.85rem;cursor:pointer}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+textarea{width:100%;min-height:92px;border:1px solid var(--line);border-radius:14px;padding:12px 14px;font:inherit;background:var(--card);color:var(--ink);resize:vertical}
+textarea:focus,select:focus,button:focus-visible{outline:2px solid var(--brand);outline-offset:1px}
+.row{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-top:10px}
+.go{background:linear-gradient(90deg,var(--brand),var(--brand2));color:#fff;border:none;border-radius:12px;font-weight:700;padding:10px 24px;font-size:1rem;cursor:pointer}
+.go:disabled{opacity:.6;cursor:wait}
+details{margin-top:14px;border:1px solid var(--line);border-radius:12px;padding:8px 14px;background:var(--card)}
+summary{cursor:pointer;color:var(--muted);font-size:.9rem}
+.opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:10px;font-size:.88rem;color:var(--muted)}
+.opts label{display:block}.opts select,.opts input[type=range]{width:100%;margin-top:4px}
+select{border:1px solid var(--line);border-radius:8px;padding:6px;background:var(--card);color:var(--ink)}
+.card{border:1px solid var(--line);border-radius:16px;padding:14px 16px;background:var(--card);margin:12px 0;box-shadow:0 1px 2px rgba(20,33,61,.05)}
+.head{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:8px}
+.rank{font-weight:700}.doc{color:var(--muted);font-size:.84rem;word-break:break-all}
+.badge{font-size:.75rem;font-weight:700;border-radius:999px;padding:3px 10px;border:1px solid currentColor}
+.high{color:var(--ok)}.med{color:var(--warn)}.low{color:var(--bad)}
+.body{font-size:.93rem;line-height:1.6}
+mark{background:var(--mark);color:inherit;border-radius:4px;padding:1px 2px}
+.meta{font-size:.78rem;color:var(--muted);margin-top:8px}
+.none{border:1px solid var(--warn);border-radius:16px;padding:14px 18px;background:var(--card)}
+.none b{color:var(--warn)}
+.note{border-radius:12px;padding:10px 14px;margin:10px 0;font-size:.9rem;border:1px solid var(--line);background:var(--card)}
+.note.good{border-color:var(--ok)}.note.badn{border-color:var(--bad)}
+.feats{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin-top:28px}
+.feat{border:1px solid var(--line);border-radius:16px;padding:14px;background:var(--card)}
+.feat h4{margin:0 0 4px}.feat p{margin:0;color:var(--muted);font-size:.9rem}
+footer{text-align:center;color:var(--muted);font-size:.8rem;padding:24px 0 8px}
+.err{color:var(--bad)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav><div class="logo">Clause<span>Finder</span></div><small id="stats">loading…</small></nav>
+
+  <section class="hero">
+    <h1>Find the clause that answers the question</h1>
+    <p>Ask in plain English. Get the exact passages, with the source contract and character offsets, or a clear answer that the contracts have none.</p>
+    <div class="trust"><span class="pill">Runs locally, no data leaves your machine</span><span class="pill">Every result shows its source</span><span class="pill">Says "no answer" when unsure</span></div>
+  </section>
+
+  <div class="label">Quick clause questions</div>
+  <div class="chips" id="chips"></div>
+
+  <div class="label">Contract (recommended)</div>
+  <select id="scope" style="width:100%"><option value="">Any contract (short questions are often refused, see note below)</option></select>
+
+  <div class="label">Your question</div>
+  <textarea id="q" placeholder="e.g. Consider the Promotion Agreement between Depomed, Inc. and King Pharmaceuticals, Inc.; Is there an anti-assignment clause?"></textarea>
+  <div class="row"><button class="go" id="go">Find clauses</button><span id="status" class="pill" hidden></span></div>
+
+  <details>
+    <summary>Settings and evaluation mode</summary>
+    <div class="opts">
+      <label>Pipeline configuration<select id="cfg"></select></label>
+      <label>Results to show: <b id="kv">5</b><input id="k" type="range" min="1" max="10" value="5"></label>
+      <label>Context around each passage: <b id="cv">400</b> chars<input id="c" type="range" min="0" max="1500" step="100" value="400"></label>
+      <label><input type="checkbox" id="evalmode"> Evaluation mode: compare with the expert answer for train queries<br>
+        <select id="ex"><option value="">Pick a train query…</option></select></label>
+    </div>
+    <p class="meta" id="meta"></p>
+  </details>
+
+  <div id="out" aria-live="polite"></div>
+
+  <section class="feats">
+    <div class="feat"><h4>Exact sources</h4><p>Each result is an exact slice of the contract, with character offsets you can check.</p></div>
+    <div class="feat"><h4>Knows when to stop</h4><p>A threshold fitted on training data returns nothing, and says so, when no passage is relevant enough.</p></div>
+    <div class="feat"><h4>Measured, not guessed</h4><p>Every setting was chosen by a logged improvement loop. Results and failures are in REPORT.md.</p></div>
+  </section>
+  <footer>Research prototype. Not legal advice. Always read the full clause in the source contract.</footer>
+</div>
+
+<script>
+const $ = id => document.getElementById(id);
+const SHORTCUTS = {
+  "Termination":"Can this contract be terminated for convenience, and under what conditions?",
+  "Governing law":"What is the governing law for this contract?",
+  "Exclusivity":"Does this contract include an exclusivity agreement?",
+  "Liability cap":"Is there a cap on liability under this contract?",
+  "Assignment":"Is there an anti-assignment clause in this contract?",
+  "IP ownership":"How is intellectual property ownership assigned in this contract?",
+  "Renewal":"What is the renewal term for this contract?",
+  "Audit rights":"What are the audit rights under this contract?",
+  "Insurance":"What are the insurance requirements under this contract?",
+  "Non-compete":"Is there a non-compete clause in this contract?"
+};
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+for (const [label, text] of Object.entries(SHORTCUTS)) {
+  const b = document.createElement('button'); b.className = 'chip'; b.textContent = label;
+  b.onclick = () => { $('q').value = text; $('q').focus(); };
+  $('chips').appendChild(b);
+}
+$('k').oninput = () => $('kv').textContent = $('k').value;
+$('c').oninput = () => $('cv').textContent = $('c').value;
+$('ex').onchange = () => { if ($('ex').value) { $('q').value = $('ex').value; $('evalmode').checked = true; } };
+
+async function loadMeta(cfg) {
+  $('stats').textContent = 'indexing…';
+  try {
+    const r = await fetch('/api/meta' + (cfg ? '?config=' + encodeURIComponent(cfg) : ''));
+    const m = await r.json();
+    if (m.error) throw new Error(m.error);
+    $('stats').textContent = `${m.contracts} contracts · ${m.passages.toLocaleString()} passages`;
+    $('meta').textContent = `Abstention threshold ${m.threshold} (${m.feature}).`;
+    if ($('scope').options.length <= 1) m.scopes.forEach(x => $('scope').add(new Option(x.length > 120 ? x.slice(0, 117) + '…' : x, x)));
+    if (!$('cfg').options.length) m.configs.forEach(c => $('cfg').add(new Option(c, c)));
+    $('cfg').value = m.config;
+    if ($('ex').options.length <= 1) m.examples.forEach(e => $('ex').add(new Option((e.answerable ? '[answerable] ' : '[unanswerable] ') + e.text.slice(0, 100), e.text)));
+  } catch (e) { $('stats').textContent = 'could not load: ' + e.message; }
+}
+$('cfg').onchange = () => loadMeta($('cfg').value);
+
+function badge(conf, thr) {
+  if (!thr || thr <= 0) return ['med', 'Confidence n/a'];
+  const r = conf / thr;
+  return r >= 1.6 ? ['high', 'High confidence'] : r >= 1.2 ? ['med', 'Medium confidence'] : ['low', 'Low confidence'];
+}
+
+function render(d) {
+  let h = '';
+  if (d.error) return `<p class="err">${esc(d.error)}</p>`;
+  if (d.scope) h += `<div class="label">Contract named in the question</div><span class="pill">${esc(d.scope)}</span>`;
+  const ev = d.eval;
+  if (d.abstained) {
+    h += `<div class="none" style="margin-top:14px"><b>No answer found.</b> ${esc(d.reason)}<br><span class="meta">Tip: naming the contract (use the Contract menu) raises the confidence of a real match.<br>Confidence ${d.confidence.toFixed(1)} is below the threshold ${d.threshold == null ? '' : d.threshold.toFixed(1)}.</span></div>`;
+    if (ev) h += ev.answerable ? `<div class="note badn">Benchmark says this query IS answerable: this is a wrongful abstention.</div>` : `<div class="note good">Correct: this query is in the unanswerable set.</div>`;
+    return h;
+  }
+  if (ev && !ev.answerable) h += `<div class="note badn">This query is in the unanswerable set: the system should have abstained.</div>`;
+  if (ev && ev.answerable) h += `<div class="note">Against the expert answer: char precision ${ev.precision.toFixed(3)}, char recall ${ev.recall.toFixed(3)}</div>`;
+  h += `<div class="label">${d.hits.length} passages, best first</div>`;
+  const [cls, lab] = badge(d.confidence, d.threshold);
+  for (const x of d.hits) {
+    const b = x.rank === 1 ? `<span class="badge ${cls}">${lab}</span>` : '';
+    const ov = x.overlaps_gold === undefined ? '' : (x.overlaps_gold ? '<br>Overlaps the expert-annotated answer ✔' : '<br>No overlap with the expert-annotated answer');
+    h += `<div class="card"><div class="head"><div><span class="rank">#${x.rank}</span> <span class="doc">${esc(x.doc)}</span></div>${b}</div>
+      <div class="body">${x.html}</div><div class="meta">Characters ${x.start}–${x.end} · score ${x.score.toFixed(2)}${ov}</div></div>`;
+  }
+  return h;
+}
+
+async function run() {
+  let query = $('q').value.trim();
+  if (query && $('scope').value && !/^consider the /i.test(query)) query = `Consider the ${$('scope').value}; ${query}`;
+  if (!query) { $('out').innerHTML = '<p class="meta">Type a question or pick a quick clause question above.</p>'; return; }
+  $('go').disabled = true; $('status').hidden = false; $('status').textContent = 'searching…';
+  try {
+    const r = await fetch('/api/search', {method:'POST', headers:{'Content-Type':'application/json'},
+      body: JSON.stringify({query, config:$('cfg').value || 'final', k:+$('k').value, context:+$('c').value, eval_mode:$('evalmode').checked})});
+    $('out').innerHTML = render(await r.json());
+  } catch (e) { $('out').innerHTML = `<p class="err">${esc(e.message)}</p>`; }
+  $('go').disabled = false; $('status').hidden = true;
+}
+$('go').onclick = run;
+$('q').addEventListener('keydown', e => { if (e.key === 'Enter' && (e.ctrlKey || e.metaKey)) run(); });
+loadMeta('');
+</script>
+</body>
+</html>

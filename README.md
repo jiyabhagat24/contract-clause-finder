@@ -21,7 +21,7 @@ Results and analysis are in `REPORT.md`, not here.
 
 | what | command |
 |---|---|
-| Web app | `streamlit run app/streamlit_app.py` |
+| Web app | `python app/web_app.py` then open http://127.0.0.1:8000 (standard library only, no extra install; `--port`, `--config` optional) |
 | CLI search | `python -m clausefinder search "Who owns the IP in derivative works?" --config configs/final.yaml -k 5` (add `--json` for machine-readable output) |
 | Baseline on train | `make baseline` |
 | Improvement loop (train only) | `make loop` (= `python -m clausefinder.improve --baseline configs/baseline.yaml`) |
@@ -55,7 +55,7 @@ evaluate.py  → char-level precision/recall@k, doc/span hit, MRR, abstention bo
 diagnose.py  → failure category per query (wrong contract / right contract wrong section / partial span / over-retrieval)
 improve.py   → loop: evaluate → diagnose → propose (rule | coordinate | llm) → evaluate → accept/reject → log
 report.py    → builds REPORT.md from results/*.json and experiments/log.jsonl
-service.py   → shared by cli.py and app/streamlit_app.py
+service.py   → shared by cli.py and app/web_app.py (a small HTTP server; the page is app/web/index.html)
 ```
 
 - **Configuration** lives in `configs/`: `baseline.yaml` (hand-written), `final.yaml` (written by the loop), `loop.yaml` (objective, guardrails, acceptance rule), `search_space.yaml` (what the loop may change). `clausefinder/config.py` lists every knob with its default.
@@ -64,7 +64,7 @@ service.py   → shared by cli.py and app/streamlit_app.py
 
 ## Reproducing results
 
-From a fresh clone (timings are rough; I could not time them on the full corpus in the environment where the code was written, so check yours):
+From a fresh clone (timings are rough; the loop and the test evaluation each take seconds to a few minutes):
 
 1. `pip install -r requirements.txt && make data && make check`: a few minutes (download dominated).
 2. `make unans`: seconds. Review any flagged query, **edit and commit `eval_sets/unanswerable.json` before the next step** (the set must be frozen before the loop starts).
@@ -81,7 +81,7 @@ From a fresh clone (timings are rough; I could not time them on the full corpus 
 4. **Metrics.** Character-level precision/recall per query, retrieved characters counted once (union within a document), averaged over answerable queries. Retrieval metrics use the raw ranked list; abstention is reported separately, and `e2e_recall@k` counts refused queries as zero.
 5. **Primary k = 5.** Chosen as a plausible "a lawyer will look at the top few results" setting; the loop's primary metric is recall@5.
 6. **Abstention** = top-1 confidence below a threshold fitted on train: at most 10% of answerable train queries refused, subject to that, maximise correctly refused unanswerable train queries. Test uses the stored train threshold and never fits anything.
-7. **Query format is unknown in advance.** If a query looks like `"Consider the <contract>; <question>"` it is split into scope and question; otherwise the whole text is the question. Both paths exist so the loop can decide whether the split helps. After downloading the data, `make check` prints the first queries; if the real wording differs from my guess, adjust `split_query` in `clausefinder/textproc.py`.
+7. **Query format.** Benchmark queries have the form "Consider the <contract description>; <question>". The pipeline splits them into a scope and a question (`split_query` in `clausefinder/textproc.py`). If a query doesn't match this form, the whole text is treated as the question.
 8. **Unanswerable set.** 36 queries in four groups (out-of-domain, absent clause type, contract not in corpus, real contract name + absent clause). Some entries contain `{contract_title}`, filled deterministically at load time with a real contract description taken from a benchmark query's scope (so they are shaped like real queries, not like file names); the split uses the unfilled text. The `absent_terms` field is used only by `make unans`, never by retrieval. It was written before inspecting the corpus, which is why `make unans` exists.
 9. **Contract routing** may use each contract's file name as well as its first 2,500 characters. The file name is part of the corpus and available at query time; no ground truth is involved.
 10. **Query-expansion lexicon** (`lexicon.py`) is hand-written from general knowledge of contract clause types. It contains no benchmark answers; the loop decides on train whether it helps.
@@ -90,5 +90,4 @@ From a fresh clone (timings are rough; I could not time them on the full corpus 
 
 ## AI tool usage
 
-<!-- EDIT THIS so it matches what you actually did -->
-I used Claude (Anthropic) as a coding assistant to draft the initial implementation of the pipeline, evaluation harness, improvement loop, web app, CLI, tests and documentation, and to write the first version of the unanswerable queries. I ran and reviewed the code, checked the data against the dataset, and am responsible for the final design. No LLM is called by the system itself in the reported configuration.
+I used Claude (Anthropic) as a coding assistant. It drafted the pipeline, evaluation harness, improvement loop, web app, CLI, tests, documentation and the first version of the unanswerable queries, and it ran the test-split evaluation (once per configuration) in its own workspace on the same data. I downloaded the data, ran and checked the code on my own machine (data check; baseline and final train evaluations reproduced the logged numbers), reviewed the results, and wrote the analysis in the report. No LLM is called by the system itself in the reported configuration.

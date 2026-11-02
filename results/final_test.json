@@ -1,0 +1,4884 @@
+{
+ "config": "final",
+ "config_hash": "6fb072a0cc",
+ "split": "test",
+ "threshold": {
+  "threshold": 31.07855224609375,
+  "wrongful": 0.1,
+  "correct": 0.8888888888888888,
+  "n_ans": 140,
+  "n_unans": 27
+ },
+ "summary": {
+  "n_answerable": 54,
+  "n_unanswerable": 9,
+  "precision@1": 0.09949068789629682,
+  "recall@1": 0.07921113324533663,
+  "f1@1": 0.07522977286872079,
+  "doc_hit@1": 0.8333333333333334,
+  "span_hit@1": 0.12962962962962962,
+  "e2e_recall@1": 0.07054514774153017,
+  "precision@2": 0.11437383525367152,
+  "recall@2": 0.215309509335984,
+  "f1@2": 0.12658983363470327,
+  "doc_hit@2": 0.8888888888888888,
+  "span_hit@2": 0.2962962962962963,
+  "e2e_recall@2": 0.20342551605668668,
+  "precision@3": 0.0983521495142457,
+  "recall@3": 0.2870134329767529,
+  "f1@3": 0.12332251848473584,
+  "doc_hit@3": 0.9074074074074074,
+  "span_hit@3": 0.37037037037037035,
+  "e2e_recall@3": 0.26606641782802326,
+  "precision@5": 0.08404909782702154,
+  "recall@5": 0.3855578409118419,
+  "f1@5": 0.11951028102050383,
+  "doc_hit@5": 0.9444444444444444,
+  "span_hit@5": 0.48148148148148145,
+  "e2e_recall@5": 0.35588473703702345,
+  "precision@10": 0.05637654513516465,
+  "recall@10": 0.4772004180844733,
+  "f1@10": 0.0917464843722686,
+  "doc_hit@10": 0.9629629629629629,
+  "span_hit@10": 0.5740740740740741,
+  "e2e_recall@10": 0.44473946314188606,
+  "mrr": 0.275977366255144,
+  "wrongful_abstention_rate": 0.09259259259259259,
+  "correct_abstention_rate": 1.0,
+  "correct_abstention_by_group": {
+   "absent_clause": {
+    "rate": 1.0,
+    "n": 5
+   },
+   "missing_contract": {
+    "rate": 1.0,
+    "n": 3
+   },
+   "out_of_domain": {
+    "rate": 1.0,
+    "n": 1
+   }
+  }
+ },
+ "records": [
+  {
+   "qid": "b0001",
+   "query": "Consider the Service Agreement between BicycleTX Ltd and Nigel Crockett for Chief Business Officer Position; What is the expiration date of this contract?",
+   "answerable": true,
+   "group": "benchmark",
+   "split": "test",
+   "confidence": 32.67732620239258,
+   "features": {
+    "raw_top": 32.67732620239258,
+    "norm_top": 0.21127928995740755,
+    "z_top": 9.395991751913714
+   },
+   "abstained": false,
+   "reason": "",
+   "top_hits": [
+    [
+     "cuad/PenntexMidstreamPartnersLp_20150416_S-1A_EX-10.4_9042833_EX-10.4_Transportation Agreement.txt",
+     49279,
+     49733,
+     0.032
+    ],
+    [
+     "cuad/ArcGroupInc_20171211_8-K_EX-10.1_10976103_EX-10.1_Sponsorship Agreement.txt",
+     1129,
+     1696,
+     0.0308
+    ],
+    [
+     "cuad/DYNAMEXINC_06_06_1996-EX-10.4-TRANSPORTATION SERVICES AGREEMENT.txt",
+     47972,
+     48566,
+     0.0308
+    ]
+   ],
+   "gold": [
+    [
+     "cuad/BICYCLETHERAPEUTICSPLC_03_10_2020-EX-10.11-SERVICE AGREEMENT.txt",
+     693,
+     859
+    ]
+   ],
+   "per_k": {
+    "1": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 0.0,
+     "span_hit": 0.0
+    },
+    "2": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 0.0,
+     "span_hit": 0.0
+    },
+    "3": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 0.0,
+     "span_hit": 0.0
+    },
+    "5": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 0.0,
+     "span_hit": 0.0
+    },
+    "10": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 0.0,
+     "span_hit": 0.0
+    }
+   },
+   "rr": 0.0,
+   "category": "wrong_document"
+  },
+  {
+   "qid": "b0008",
+   "query": "Consider the Cooperation Agreement between HPIL ENERGYTECH Inc. and GINARES GROUP AG for Renewable Energy Projects; Can this contract be terminated for convenience, and under what conditions?",
+   "answerable": true,
+   "group": "benchmark",
+   "split": "test",
+   "confidence": 43.558448791503906,
+   "features": {
+    "raw_top": 43.558448791503906,
+    "norm_top": 0.24029629887773205,
+    "z_top": 8.667033511142115
+   },
+   "abstained": false,
+   "reason": "",
+   "top_hits": [
+    [
+     "cuad/HPILHOLDING_01_07_2015-EX-99.1-COOPERATION AGREEMENT.txt",
+     5227,
+     5744,
+     0.0325
+    ],
+    [
+     "cuad/HPILHOLDING_01_07_2015-EX-99.1-COOPERATION AGREEMENT.txt",
+     13762,
+     13806,
+     0.032
+    ],
+    [
+     "cuad/HPILHOLDING_01_07_2015-EX-99.1-COOPERATION AGREEMENT.txt",
+     3480,
+     3970,
+     0.0313
+    ]
+   ],
+   "gold": [
+    [
+     "cuad/HPILHOLDING_01_07_2015-EX-99.1-COOPERATION AGREEMENT.txt",
+     18172,
+     18336
+    ]
+   ],
+   "per_k": {
+    "1": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    },
+    "2": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    },
+    "3": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    },
+    "5": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    },
+    "10": {
+     "precision": 0.040877367896311065,
+     "recall": 1.0,
+     "f1": 0.07854406130268199,
+     "doc_hit": 1.0,
+     "span_hit": 1.0
+    }
+   },
+   "rr": 0.1111111111111111,
+   "category": "right_doc_wrong_section"
+  },
+  {
+   "qid": "b0014",
+   "query": "Consider the Service Agreement between Theravance Biopharma UK Limited and Brett Haumann; What is the governing law for this contract?",
+   "answerable": true,
+   "group": "benchmark",
+   "split": "test",
+   "confidence": 52.22629165649414,
+   "features": {
+    "raw_top": 52.22629165649414,
+    "norm_top": 0.32508703459500493,
+    "z_top": 15.752730283874246
+   },
+   "abstained": false,
+   "reason": "",
+   "top_hits": [
+    [
+     "cuad/DeltathreeInc_19991102_S-1A_EX-10.19_6227850_EX-10.19_Co-Branding Agreement_ Service Agreement.txt",
+     26053,
+     26517,
+     0.0323
+    ],
+    [
+     "cuad/ON2TECHNOLOGIES,INC_11_17_2006-EX-10.3-SUPPORT AND MAINTENANCE AGREEMENT.txt",
+     30507,
+     30921,
+     0.0313
+    ],
+    [
+     "cuad/DYNAMEXINC_06_06_1996-EX-10.4-TRANSPORTATION SERVICES AGREEMENT.txt",
+     43794,
+     44274,
+     0.0305
+    ]
+   ],
+   "gold": [
+    [
+     "cuad/THERAVANCEBIOPHARMA,INC_05_08_2020-EX-10.2-SERVICE AGREEMENT.txt",
+     32015,
+     32250
+    ]
+   ],
+   "per_k": {
+    "1": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 0.0,
+     "span_hit": 0.0
+    },
+    "2": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 0.0,
+     "span_hit": 0.0
+    },
+    "3": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 0.0,
+     "span_hit": 0.0
+    },
+    "5": {
+     "precision": 0.09898904802021904,
+     "recall": 1.0,
+     "f1": 0.18014564967420468,
+     "doc_hit": 1.0,
+     "span_hit": 1.0
+    },
+    "10": {
+     "precision": 0.05112029584511638,
+     "recall": 1.0,
+     "f1": 0.0972682119205298,
+     "doc_hit": 1.0,
+     "span_hit": 1.0
+    }
+   },
+   "rr": 0.2,
+   "category": "covered_low_precision"
+  },
+  {
+   "qid": "b0018",
+   "query": "Consider the Service Agreement between Theravance Biopharma UK Limited and Brett Haumann; Does this contract provide for joint intellectual property ownership?",
+   "answerable": true,
+   "group": "benchmark",
+   "split": "test",
+   "confidence": 52.22629165649414,
+   "features": {
+    "raw_top": 52.22629165649414,
+    "norm_top": 0.2571614962916836,
+    "z_top": 13.42094543389992
+   },
+   "abstained": false,
+   "reason": "",
+   "top_hits": [
+    [
+     "cuad/DUOSTECHNOLOGIESGROUP,INC_04_21_2009-EX-10.1-STRATEGIC ALLIANCE AGREEMENT.txt",
+     12996,
+     13453,
+     0.031
+    ],
+    [
+     "cuad/HealthcareIntegratedTechnologiesInc_20190812_8-K_EX-10.1_11776966_EX-10.1_Reseller Agreement.txt",
+     8749,
+     9220,
+     0.0308
+    ],
+    [
+     "cuad/ON2TECHNOLOGIES,INC_11_17_2006-EX-10.3-SUPPORT AND MAINTENANCE AGREEMENT.txt",
+     22200,
+     22687,
+     0.0297
+    ]
+   ],
+   "gold": [
+    [
+     "cuad/THERAVANCEBIOPHARMA,INC_05_08_2020-EX-10.2-SERVICE AGREEMENT.txt",
+     16945,
+     17247
+    ]
+   ],
+   "per_k": {
+    "1": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 0.0,
+     "span_hit": 0.0
+    },
+    "2": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 0.0,
+     "span_hit": 0.0
+    },
+    "3": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 0.0,
+     "span_hit": 0.0
+    },
+    "5": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 0.0,
+     "span_hit": 0.0
+    },
+    "10": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 0.0,
+     "span_hit": 0.0
+    }
+   },
+   "rr": 0.0,
+   "category": "wrong_document"
+  },
+  {
+   "qid": "b0021",
+   "query": "Consider the Sponsorship Agreement between R. C. Boyd Enterprises, LLC and Cano Petroleum, Inc. for 'Honey Hole'; What is the governing law for this contract?",
+   "answerable": true,
+   "group": "benchmark",
+   "split": "test",
+   "confidence": 49.732025146484375,
+   "features": {
+    "raw_top": 49.732025146484375,
+    "norm_top": 0.25256291177960705,
+    "z_top": 14.250769837566102
+   },
+   "abstained": false,
+   "reason": "",
+   "top_hits": [
+    [
+     "cuad/DeltathreeInc_19991102_S-1A_EX-10.19_6227850_EX-10.19_Co-Branding Agreement_ Service Agreement.txt",
+     26053,
+     26517,
+     0.032
+    ],
+    [
+     "cuad/CANOPETROLEUM,INC_12_13_2007-EX-10.1-Sponsorship Agreement.txt",
+     4159,
+     4756,
+     0.0318
+    ],
+    [
+     "cuad/CANOPETROLEUM,INC_12_13_2007-EX-10.1-Sponsorship Agreement.txt",
+     8151,
+     8852,
+     0.0315
+    ]
+   ],
+   "gold": [
+    [
+     "cuad/CANOPETROLEUM,INC_12_13_2007-EX-10.1-Sponsorship Agreement.txt",
+     4159,
+     4489
+    ]
+   ],
+   "per_k": {
+    "1": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 0.0,
+     "span_hit": 0.0
+    },
+    "2": {
+     "precision": 0.3110273327049953,
+     "recall": 1.0,
+     "f1": 0.4744787922358016,
+     "doc_hit": 1.0,
+     "span_hit": 1.0
+    },
+    "3": {
+     "precision": 0.1872871736662883,
+     "recall": 1.0,
+     "f1": 0.31548757170172087,
+     "doc_hit": 1.0,
+     "span_hit": 1.0
+    },
+    "5": {
+     "precision": 0.1280558789289872,
+     "recall": 1.0,
+     "f1": 0.22703818369453047,
+     "doc_hit": 1.0,
+     "span_hit": 1.0
+    },
+    "10": {
+     "precision": 0.06387921022067364,
+     "recall": 1.0,
+     "f1": 0.1200873362445415,
+     "doc_hit": 1.0,
+     "span_hit": 1.0
+    }
+   },
+   "rr": 0.5,
+   "category": "covered_low_precision"
+  },
+  {
+   "qid": "b0023",
+   "query": "Consider the Sponsorship Agreement between R. C. Boyd Enterprises, LLC and Cano Petroleum, Inc. for 'Honey Hole'; Is there a minimum commitment required under this contract?",
+   "answerable": true,
+   "group": "benchmark",
+   "split": "test",
+   "confidence": 49.732025146484375,
+   "features": {
+    "raw_top": 49.732025146484375,
+    "norm_top": 0.25287707161337447,
+    "z_top": 17.588512816661314
+   },
+   "abstained": false,
+   "reason": "",
+   "top_hits": [
+    [
+     "cuad/CANOPETROLEUM,INC_12_13_2007-EX-10.1-Sponsorship Agreement.txt",
+     8151,
+     8852,
+     0.032
+    ],
+    [
+     "cuad/CANOPETROLEUM,INC_12_13_2007-EX-10.1-Sponsorship Agreement.txt",
+     175,
+     758,
+     0.0318
+    ],
+    [
+     "cuad/CANOPETROLEUM,INC_12_13_2007-EX-10.1-Sponsorship Agreement.txt",
+     760,
+     1227,
+     0.0318
+    ]
+   ],
+   "gold": [
+    [
+     "cuad/CANOPETROLEUM,INC_12_13_2007-EX-10.1-Sponsorship Agreement.txt",
+     1116,
+     1204
+    ],
+    [
+     "cuad/CANOPETROLEUM,INC_12_13_2007-EX-10.1-Sponsorship Agreement.txt",
+     2160,
+     2302
+    ]
+   ],
+   "per_k": {
+    "1": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    },
+    "2": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    },
+    "3": {
+     "precision": 0.05025699600228441,
+     "recall": 0.3826086956521739,
+     "f1": 0.08884401817264008,
+     "doc_hit": 1.0,
+     "span_hit": 1.0
+    },
+    "5": {
+     "precision": 0.035685320356853206,
+     "recall": 0.3826086956521739,
+     "f1": 0.06528189910979229,
+     "doc_hit": 1.0,
+     "span_hit": 1.0
+    },
+    "10": {
+     "precision": 0.019995455578277664,
+     "recall": 0.3826086956521739,
+     "f1": 0.03800475059382423,
+     "doc_hit": 1.0,
+     "span_hit": 1.0
+    }
+   },
+   "rr": 0.3333333333333333,
+   "category": "partial_span"
+  },
+  {
+   "qid": "b0027",
+   "query": "Consider the Sponsorship Agreement between Excite, Inc. and Vitamin Shoppe Industries Inc. for Promotion on WebCrawler Channels; Is there uncapped liability under this contract?",
+   "answerable": true,
+   "group": "benchmark",
+   "split": "test",
+   "confidence": 37.4463005065918,
+   "features": {
+    "raw_top": 37.4463005065918,
+    "norm_top": 0.20699356713165024,
+    "z_top": 10.391857242531186
+   },
+   "abstained": false,
+   "reason": "",
+   "top_hits": [
+    [
+     "cuad/VITAMINSHOPPECOMINC_09_13_1999-EX-10.26-SPONSORSHIP AGREEMENT.txt",
+     2488,
+     2763,
+     0.0325
+    ],
+    [
+     "cuad/VITAMINSHOPPECOMINC_09_13_1999-EX-10.26-SPONSORSHIP AGREEMENT.txt",
+     9229,
+     9801,
+     0.0325
+    ],
+    [
+     "cuad/VITAMINSHOPPECOMINC_09_13_1999-EX-10.26-SPONSORSHIP AGREEMENT.txt",
+     7066,
+     7653,
+     0.0312
+    ]
+   ],
+   "gold": [
+    [
+     "cuad/VITAMINSHOPPECOMINC_09_13_1999-EX-10.26-SPONSORSHIP AGREEMENT.txt",
+     54279,
+     54600
+    ]
+   ],
+   "per_k": {
+    "1": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    },
+    "2": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    },
+    "3": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    },
+    "5": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    },
+    "10": {
+     "precision": 0.06531027466937946,
+     "recall": 1.0,
+     "f1": 0.12261268143621086,
+     "doc_hit": 1.0,
+     "span_hit": 1.0
+    }
+   },
+   "rr": 0.16666666666666666,
+   "category": "right_doc_wrong_section"
+  },
+  {
+   "qid": "b0034",
+   "query": "Consider the Strategic Alliance Agreement between Information System Associates, Inc. and Rubicon Software Group plc; Is there a non-compete clause in this contract?",
+   "answerable": true,
+   "group": "benchmark",
+   "split": "test",
+   "confidence": 31.646366119384766,
+   "features": {
+    "raw_top": 31.646366119384766,
+    "norm_top": 0.18213131291132598,
+    "z_top": 8.09790563748562
+   },
+   "abstained": false,
+   "reason": "",
+   "top_hits": [
+    [
+     "cuad/DUOSTECHNOLOGIESGROUP,INC_04_21_2009-EX-10.1-STRATEGIC ALLIANCE AGREEMENT.txt",
+     20422,
+     21022,
+     0.032
+    ],
+    [
+     "cuad/DUOSTECHNOLOGIESGROUP,INC_04_21_2009-EX-10.1-STRATEGIC ALLIANCE AGREEMENT.txt",
+     0,
+     547,
+     0.0318
+    ],
+    [
+     "cuad/DUOSTECHNOLOGIESGROUP,INC_04_21_2009-EX-10.1-STRATEGIC ALLIANCE AGREEMENT.txt",
+     23094,
+     23547,
+     0.0313
+    ]
+   ],
+   "gold": [
+    [
+     "cuad/DUOSTECHNOLOGIESGROUP,INC_04_21_2009-EX-10.1-STRATEGIC ALLIANCE AGREEMENT.txt",
+     20426,
+     21063
+    ],
+    [
+     "cuad/DUOSTECHNOLOGIESGROUP,INC_04_21_2009-EX-10.1-STRATEGIC ALLIANCE AGREEMENT.txt",
+     21989,
+     22639
+    ]
+   ],
+   "per_k": {
+    "1": {
+     "precision": 0.9933333333333333,
+     "recall": 0.4630924630924631,
+     "f1": 0.6316905140434552,
+     "doc_hit": 1.0,
+     "span_hit": 1.0
+    },
+    "2": {
+     "precision": 0.5196163905841326,
+     "recall": 0.4630924630924631,
+     "f1": 0.4897288414133114,
+     "doc_hit": 1.0,
+     "span_hit": 1.0
+    },
+    "3": {
+     "precision": 0.3725,
+     "recall": 0.4630924630924631,
+     "f1": 0.4128853481122272,
+     "doc_hit": 1.0,
+     "span_hit": 1.0
+    },
+    "5": {
+     "precision": 0.4659890539483972,
+     "recall": 0.9261849261849262,
+     "f1": 0.6200260078023406,
+     "doc_hit": 1.0,
+     "span_hit": 1.0
+    },
+    "10": {
+     "precision": 0.24175397749320915,
+     "recall": 0.9681429681429682,
+     "f1": 0.3868964446514516,
+     "doc_hit": 1.0,
+     "span_hit": 1.0
+    }
+   },
+   "rr": 1.0,
+   "category": "success"
+  },
+  {
+   "qid": "b0037",
+   "query": "Consider the Strategic Alliance Agreement between Information System Associates, Inc. and Rubicon Software Group plc; Is there an anti-assignment clause in this contract?",
+   "answerable": true,
+   "group": "benchmark",
+   "split": "test",
+   "confidence": 31.646366119384766,
+   "features": {
+    "raw_top": 31.646366119384766,
+    "norm_top": 0.22003710648952451,
+    "z_top": 8.280892962071336
+   },
+   "abstained": false,
+   "reason": "",
+   "top_hits": [
+    [
+     "cuad/DUOSTECHNOLOGIESGROUP,INC_04_21_2009-EX-10.1-STRATEGIC ALLIANCE AGREEMENT.txt",
+     0,
+     547,
+     0.0323
+    ],
+    [
+     "cuad/DUOSTECHNOLOGIESGROUP,INC_04_21_2009-EX-10.1-STRATEGIC ALLIANCE AGREEMENT.txt",
+     36711,
+     37219,
+     0.0313
+    ],
+    [
+     "cuad/DUOSTECHNOLOGIESGROUP,INC_04_21_2009-EX-10.1-STRATEGIC ALLIANCE AGREEMENT.txt",
+     10893,
+     11382,
+     0.0303
+    ]
+   ],
+   "gold": [
+    [
+     "cuad/DUOSTECHNOLOGIESGROUP,INC_04_21_2009-EX-10.1-STRATEGIC ALLIANCE AGREEMENT.txt",
+     36711,
+     37219
+    ]
+   ],
+   "per_k": {
+    "1": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    },
+    "2": {
+     "precision": 0.4815165876777251,
+     "recall": 1.0,
+     "f1": 0.6500319897632757,
+     "doc_hit": 1.0,
+     "span_hit": 1.0
+    },
+    "3": {
+     "precision": 0.3290155440414508,
+     "recall": 1.0,
+     "f1": 0.4951267056530214,
+     "doc_hit": 1.0,
+     "span_hit": 1.0
+    },
+    "5": {
+     "precision": 0.19011976047904192,
+     "recall": 1.0,
+     "f1": 0.31949685534591193,
+     "doc_hit": 1.0,
+     "span_hit": 1.0
+    },
+    "10": {
+     "precision": 0.10186484860637658,
+     "recall": 1.0,
+     "f1": 0.1848953594176524,
+     "doc_hit": 1.0,
+     "span_hit": 1.0
+    }
+   },
+   "rr": 0.5,
+   "category": "covered_low_precision"
+  },
+  {
+   "qid": "b0038",
+   "query": "Consider the Strategic Alliance Agreement between Information System Associates, Inc. and Rubicon Software Group plc; Does this contract include any revenue or profit-sharing arrangements?",
+   "answerable": true,
+   "group": "benchmark",
+   "split": "test",
+   "confidence": 31.646366119384766,
+   "features": {
+    "raw_top": 31.646366119384766,
+    "norm_top": 0.16231346846253888,
+    "z_top": 7.649191252248139
+   },
+   "abstained": false,
+   "reason": "",
+   "top_hits": [
+    [
+     "cuad/DUOSTECHNOLOGIESGROUP,INC_04_21_2009-EX-10.1-STRATEGIC ALLIANCE AGREEMENT.txt",
+     10893,
+     11382,
+     0.032
+    ],
+    [
+     "cuad/DUOSTECHNOLOGIESGROUP,INC_04_21_2009-EX-10.1-STRATEGIC ALLIANCE AGREEMENT.txt",
+     0,
+     547,
+     0.032
+    ],
+    [
+     "cuad/DUOSTECHNOLOGIESGROUP,INC_04_21_2009-EX-10.1-STRATEGIC ALLIANCE AGREEMENT.txt",
+     11387,
+     11902,
+     0.032
+    ]
+   ],
+   "gold": [
+    [
+     "cuad/DUOSTECHNOLOGIESGROUP,INC_04_21_2009-EX-10.1-STRATEGIC ALLIANCE AGREEMENT.txt",
+     11393,
+     11877
+    ]
+   ],
+   "per_k": {
+    "1": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    },
+    "2": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    },
+    "3": {
+     "precision": 0.3120567375886525,
+     "recall": 1.0,
+     "f1": 0.4756756756756757,
+     "doc_hit": 1.0,
+     "span_hit": 1.0
+    },
+    "5": {
+     "precision": 0.18127340823970037,
+     "recall": 1.0,
+     "f1": 0.3069118579581484,
+     "doc_hit": 1.0,
+     "span_hit": 1.0
+    },
+    "10": {
+     "precision": 0.09414510795565065,
+     "recall": 1.0,
+     "f1": 0.1720888888888889,
+     "doc_hit": 1.0,
+     "span_hit": 1.0
+    }
+   },
+   "rr": 0.3333333333333333,
+   "category": "covered_low_precision"
+  },
+  {
+   "qid": "b0042",
+   "query": "Consider the Strategic Alliance Agreement between Information System Associates, Inc. and Rubicon Software Group plc; Are there any services to be provided after the termination of this contract?",
+   "answerable": true,
+   "group": "benchmark",
+   "split": "test",
+   "confidence": 31.646366119384766,
+   "features": {
+    "raw_top": 31.646366119384766,
+    "norm_top": 0.24798278520618677,
+    "z_top": 7.026869516787996
+   },
+   "abstained": false,
+   "reason": "",
+   "top_hits": [
+    [
+     "cuad/DUOSTECHNOLOGIESGROUP,INC_04_21_2009-EX-10.1-STRATEGIC ALLIANCE AGREEMENT.txt",
+     0,
+     547,
+     0.0318
+    ],
+    [
+     "cuad/DUOSTECHNOLOGIESGROUP,INC_04_21_2009-EX-10.1-STRATEGIC ALLIANCE AGREEMENT.txt",
+     9185,
+     9753,
+     0.0317
+    ],
+    [
+     "cuad/DUOSTECHNOLOGIESGROUP,INC_04_21_2009-EX-10.1-STRATEGIC ALLIANCE AGREEMENT.txt",
+     8647,
+     9184,
+     0.0315
+    ]
+   ],
+   "gold": [
+    [
+     "cuad/DUOSTECHNOLOGIESGROUP,INC_04_21_2009-EX-10.1-STRATEGIC ALLIANCE AGREEMENT.txt",
+     12612,
+     12792
+    ]
+   ],
+   "per_k": {
+    "1": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    },
+    "2": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    },
+    "3": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    },
+    "5": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    },
+    "10": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    }
+   },
+   "rr": 0.0,
+   "category": "right_doc_wrong_section"
+  },
+  {
+   "qid": "b0043",
+   "query": "Consider the Strategic Alliance Agreement between Information System Associates, Inc. and Rubicon Software Group plc; Is there uncapped liability under this contract?",
+   "answerable": true,
+   "group": "benchmark",
+   "split": "test",
+   "confidence": 31.646366119384766,
+   "features": {
+    "raw_top": 31.646366119384766,
+    "norm_top": 0.19127355151740966,
+    "z_top": 7.914915327425427
+   },
+   "abstained": false,
+   "reason": "",
+   "top_hits": [
+    [
+     "cuad/DUOSTECHNOLOGIESGROUP,INC_04_21_2009-EX-10.1-STRATEGIC ALLIANCE AGREEMENT.txt",
+     0,
+     547,
+     0.032
+    ],
+    [
+     "cuad/DUOSTECHNOLOGIESGROUP,INC_04_21_2009-EX-10.1-STRATEGIC ALLIANCE AGREEMENT.txt",
+     32504,
+     32730,
+     0.032
+    ],
+    [
+     "cuad/DUOSTECHNOLOGIESGROUP,INC_04_21_2009-EX-10.1-STRATEGIC ALLIANCE AGREEMENT.txt",
+     12996,
+     13453,
+     0.0293
+    ]
+   ],
+   "gold": [
+    [
+     "cuad/DUOSTECHNOLOGIESGROUP,INC_04_21_2009-EX-10.1-STRATEGIC ALLIANCE AGREEMENT.txt",
+     32028,
+     32397
+    ],
+    [
+     "cuad/DUOSTECHNOLOGIESGROUP,INC_04_21_2009-EX-10.1-STRATEGIC ALLIANCE AGREEMENT.txt",
+     32504,
+     32693
+    ]
+   ],
+   "per_k": {
+    "1": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    },
+    "2": {
+     "precision": 0.2445019404915912,
+     "recall": 0.3387096774193548,
+     "f1": 0.2839969947407964,
+     "doc_hit": 1.0,
+     "span_hit": 1.0
+    },
+    "3": {
+     "precision": 0.15365853658536585,
+     "recall": 0.3387096774193548,
+     "f1": 0.21140939597315436,
+     "doc_hit": 1.0,
+     "span_hit": 1.0
+    },
+    "5": {
+     "precision": 0.08513513513513514,
+     "recall": 0.3387096774193548,
+     "f1": 0.13606911447084233,
+     "doc_hit": 1.0,
+     "span_hit": 1.0
+    },
+    "10": {
+     "precision": 0.03934221482098251,
+     "recall": 0.3387096774193548,
+     "f1": 0.07049608355091384,
+     "doc_hit": 1.0,
+     "span_hit": 1.0
+    }
+   },
+   "rr": 0.5,
+   "category": "partial_span"
+  },
+  {
+   "qid": "b0044",
+   "query": "Consider the Strategic Alliance Agreement between Information System Associates, Inc. and Rubicon Software Group plc; Is there a cap on liability under this contract?",
+   "answerable": true,
+   "group": "benchmark",
+   "split": "test",
+   "confidence": 31.646366119384766,
+   "features": {
+    "raw_top": 31.646366119384766,
+    "norm_top": 0.21959372894962478,
+    "z_top": 7.914915327425427
+   },
+   "abstained": false,
+   "reason": "",
+   "top_hits": [
+    [
+     "cuad/DUOSTECHNOLOGIESGROUP,INC_04_21_2009-EX-10.1-STRATEGIC ALLIANCE AGREEMENT.txt",
+     0,
+     547,
+     0.032
+    ],
+    [
+     "cuad/DUOSTECHNOLOGIESGROUP,INC_04_21_2009-EX-10.1-STRATEGIC ALLIANCE AGREEMENT.txt",
+     32504,
+     32730,
+     0.032
+    ],
+    [
+     "cuad/DUOSTECHNOLOGIESGROUP,INC_04_21_2009-EX-10.1-STRATEGIC ALLIANCE AGREEMENT.txt",
+     23094,
+     23547,
+     0.0293
+    ]
+   ],
+   "gold": [
+    [
+     "cuad/DUOSTECHNOLOGIESGROUP,INC_04_21_2009-EX-10.1-STRATEGIC ALLIANCE AGREEMENT.txt",
+     32028,
+     32396
+    ],
+    [
+     "cuad/DUOSTECHNOLOGIESGROUP,INC_04_21_2009-EX-10.1-STRATEGIC ALLIANCE AGREEMENT.txt",
+     32504,
+     32693
+    ]
+   ],
+   "per_k": {
+    "1": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    },
+    "2": {
+     "precision": 0.2445019404915912,
+     "recall": 0.3393177737881508,
+     "f1": 0.2842105263157895,
+     "doc_hit": 1.0,
+     "span_hit": 1.0
+    },
+    "3": {
+     "precision": 0.15415986949429036,
+     "recall": 0.3393177737881508,
+     "f1": 0.21200224340998317,
+     "doc_hit": 1.0,
+     "span_hit": 1.0
+    },
+    "5": {
+     "precision": 0.08513513513513514,
+     "recall": 0.3393177737881508,
+     "f1": 0.13611811307166008,
+     "doc_hit": 1.0,
+     "span_hit": 1.0
+    },
+    "10": {
+     "precision": 0.03863450531479967,
+     "recall": 0.3393177737881508,
+     "f1": 0.06937052670214718,
+     "doc_hit": 1.0,
+     "span_hit": 1.0
+    }
+   },
+   "rr": 0.5,
+   "category": "partial_span"
+  },
+  {
+   "qid": "b0045",
+   "query": "Consider the Strategic Alliance Agreement between Information System Associates, Inc. and Rubicon Software Group plc; Is there a covenant not to sue included in this contract?",
+   "answerable": true,
+   "group": "benchmark",
+   "split": "test",
+   "confidence": 31.646366119384766,
+   "features": {
+    "raw_top": 31.646366119384766,
+    "norm_top": 0.22150352311048335,
+    "z_top": 7.991108237498278
+   },
+   "abstained": false,
+   "reason": "",
+   "top_hits": [
+    [
+     "cuad/DUOSTECHNOLOGIESGROUP,INC_04_21_2009-EX-10.1-STRATEGIC ALLIANCE AGREEMENT.txt",
+     0,
+     547,
+     0.0325
+    ],
+    [
+     "cuad/DUOSTECHNOLOGIESGROUP,INC_04_21_2009-EX-10.1-STRATEGIC ALLIANCE AGREEMENT.txt",
+     10893,
+     11382,
+     0.0318
+    ],
+    [
+     "cuad/DUOSTECHNOLOGIESGROUP,INC_04_21_2009-EX-10.1-STRATEGIC ALLIANCE AGREEMENT.txt",
+     12996,
+     13453,
+     0.0302
+    ]
+   ],
+   "gold": [
+    [
+     "cuad/DUOSTECHNOLOGIESGROUP,INC_04_21_2009-EX-10.1-STRATEGIC ALLIANCE AGREEMENT.txt",
+     13844,
+     13911
+    ],
+    [
+     "cuad/DUOSTECHNOLOGIESGROUP,INC_04_21_2009-EX-10.1-STRATEGIC ALLIANCE AGREEMENT.txt",
+     18173,
+     18240
+    ],
+    [
+     "cuad/DUOSTECHNOLOGIESGROUP,INC_04_21_2009-EX-10.1-STRATEGIC ALLIANCE AGREEMENT.txt",
+     20121,
+     20393
+    ]
+   ],
+   "per_k": {
+    "1": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    },
+    "2": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    },
+    "3": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    },
+    "5": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    },
+    "10": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    }
+   },
+   "rr": 0.0,
+   "category": "right_doc_wrong_section"
+  },
+  {
+   "qid": "b0049",
+   "query": "Consider the Supply Agreement between Florida Chemical Company, LLC and Flotek Chemistry, LLC for Terpene Products; Is there an anti-assignment clause in this contract?",
+   "answerable": true,
+   "group": "benchmark",
+   "split": "test",
+   "confidence": 42.17292785644531,
+   "features": {
+    "raw_top": 42.17292785644531,
+    "norm_top": 0.24702057178280562,
+    "z_top": 12.523729318231032
+   },
+   "abstained": false,
+   "reason": "",
+   "top_hits": [
+    [
+     "cuad/FLOTEKINDUSTRIESINCCN_05_09_2019-EX-10.1-SUPPLY AGREEMENT.txt",
+     0,
+     583,
+     0.0328
+    ],
+    [
+     "cuad/FLOTEKINDUSTRIESINCCN_05_09_2019-EX-10.1-SUPPLY AGREEMENT.txt",
+     15731,
+     16306,
+     0.032
+    ],
+    [
+     "cuad/FLOTEKINDUSTRIESINCCN_05_09_2019-EX-10.1-SUPPLY AGREEMENT.txt",
+     4901,
+     5481,
+     0.031
+    ]
+   ],
+   "gold": [
+    [
+     "cuad/FLOTEKINDUSTRIESINCCN_05_09_2019-EX-10.1-SUPPLY AGREEMENT.txt",
+     16222,
+     16306
+    ]
+   ],
+   "per_k": {
+    "1": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    },
+    "2": {
+     "precision": 0.07253886010362694,
+     "recall": 1.0,
+     "f1": 0.13526570048309178,
+     "doc_hit": 1.0,
+     "span_hit": 1.0
+    },
+    "3": {
+     "precision": 0.04833141542002301,
+     "recall": 1.0,
+     "f1": 0.09220636663007684,
+     "doc_hit": 1.0,
+     "span_hit": 1.0
+    },
+    "5": {
+     "precision": 0.029957203994293864,
+     "recall": 1.0,
+     "f1": 0.05817174515235456,
+     "doc_hit": 1.0,
+     "span_hit": 1.0
+    },
+    "10": {
+     "precision": 0.01661721068249258,
+     "recall": 1.0,
+     "f1": 0.032691185055458254,
+     "doc_hit": 1.0,
+     "span_hit": 1.0
+    }
+   },
+   "rr": 0.5,
+   "category": "covered_low_precision"
+  },
+  {
+   "qid": "b0063",
+   "query": "Consider the Marketing and Transportation Services Agreement between Purolator Courier Ltd. and Parcelway Courier Systems Canada Ltd. (Dynamex Inc.); Does this contract include an exclusivity agreement?",
+   "answerable": true,
+   "group": "benchmark",
+   "split": "test",
+   "confidence": 52.785682678222656,
+   "features": {
+    "raw_top": 52.785682678222656,
+    "norm_top": 0.3059722370126229,
+    "z_top": 15.514626921573896
+   },
+   "abstained": false,
+   "reason": "",
+   "top_hits": [
+    [
+     "cuad/DYNAMEXINC_06_06_1996-EX-10.4-TRANSPORTATION SERVICES AGREEMENT.txt",
+     0,
+     600,
+     0.0328
+    ],
+    [
+     "cuad/DYNAMEXINC_06_06_1996-EX-10.4-TRANSPORTATION SERVICES AGREEMENT.txt",
+     7829,
+     8101,
+     0.0318
+    ],
+    [
+     "cuad/DYNAMEXINC_06_06_1996-EX-10.4-TRANSPORTATION SERVICES AGREEMENT.txt",
+     604,
+     1033,
+     0.0313
+    ]
+   ],
+   "gold": [
+    [
+     "cuad/DYNAMEXINC_06_06_1996-EX-10.4-TRANSPORTATION SERVICES AGREEMENT.txt",
+     7970,
+     8101
+    ]
+   ],
+   "per_k": {
+    "1": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    },
+    "2": {
+     "precision": 0.15022935779816513,
+     "recall": 1.0,
+     "f1": 0.2612163509471585,
+     "doc_hit": 1.0,
+     "span_hit": 1.0
+    },
+    "3": {
+     "precision": 0.10069177555726365,
+     "recall": 1.0,
+     "f1": 0.18296089385474862,
+     "doc_hit": 1.0,
+     "span_hit": 1.0
+    },
+    "5": {
+     "precision": 0.05914221218961625,
+     "recall": 1.0,
+     "f1": 0.11167945439045182,
+     "doc_hit": 1.0,
+     "span_hit": 1.0
+    },
+    "10": {
+     "precision": 0.028003420265070543,
+     "recall": 1.0,
+     "f1": 0.054481181118735705,
+     "doc_hit": 1.0,
+     "span_hit": 1.0
+    }
+   },
+   "rr": 0.5,
+   "category": "covered_low_precision"
+  },
+  {
+   "qid": "b0065",
+   "query": "Consider the Marketing and Transportation Services Agreement between Purolator Courier Ltd. and Parcelway Courier Systems Canada Ltd. (Dynamex Inc.); Can this contract be terminated for convenience, and under what conditions?",
+   "answerable": true,
+   "group": "benchmark",
+   "split": "test",
+   "confidence": 52.785682678222656,
+   "features": {
+    "raw_top": 52.785682678222656,
+    "norm_top": 0.2995334037395411,
+    "z_top": 12.979439948208666
+   },
+   "abstained": false,
+   "reason": "",
+   "top_hits": [
+    [
+     "cuad/DYNAMEXINC_06_06_1996-EX-10.4-TRANSPORTATION SERVICES AGREEMENT.txt",
+     0,
+     600,
+     0.0328
+    ],
+    [
+     "cuad/DYNAMEXINC_06_06_1996-EX-10.4-TRANSPORTATION SERVICES AGREEMENT.txt",
+     3538,
+     3870,
+     0.0315
+    ],
+    [
+     "cuad/DYNAMEXINC_06_06_1996-EX-10.4-TRANSPORTATION SERVICES AGREEMENT.txt",
+     7829,
+     8101,
+     0.0315
+    ]
+   ],
+   "gold": [
+    [
+     "cuad/DYNAMEXINC_06_06_1996-EX-10.4-TRANSPORTATION SERVICES AGREEMENT.txt",
+     33227,
+     33332
+    ]
+   ],
+   "per_k": {
+    "1": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    },
+    "2": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    },
+    "3": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    },
+    "5": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    },
+    "10": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    }
+   },
+   "rr": 0.0,
+   "category": "right_doc_wrong_section"
+  },
+  {
+   "qid": "b0066",
+   "query": "Consider the Marketing and Transportation Services Agreement between Purolator Courier Ltd. and Parcelway Courier Systems Canada Ltd. (Dynamex Inc.); What happens in the event of a change of control of one of the parties in this contract?",
+   "answerable": true,
+   "group": "benchmark",
+   "split": "test",
+   "confidence": 52.785682678222656,
+   "features": {
+    "raw_top": 52.785682678222656,
+    "norm_top": 0.24323678873614568,
+    "z_top": 12.852296179586306
+   },
+   "abstained": false,
+   "reason": "",
+   "top_hits": [
+    [
+     "cuad/DYNAMEXINC_06_06_1996-EX-10.4-TRANSPORTATION SERVICES AGREEMENT.txt",
+     0,
+     600,
+     0.0328
+    ],
+    [
+     "cuad/DYNAMEXINC_06_06_1996-EX-10.4-TRANSPORTATION SERVICES AGREEMENT.txt",
+     7829,
+     8101,
+     0.0318
+    ],
+    [
+     "cuad/DYNAMEXINC_06_06_1996-EX-10.4-TRANSPORTATION SERVICES AGREEMENT.txt",
+     604,
+     1033,
+     0.0313
+    ]
+   ],
+   "gold": [
+    [
+     "cuad/DYNAMEXINC_06_06_1996-EX-10.4-TRANSPORTATION SERVICES AGREEMENT.txt",
+     33342,
+     33500
+    ],
+    [
+     "cuad/DYNAMEXINC_06_06_1996-EX-10.4-TRANSPORTATION SERVICES AGREEMENT.txt",
+     47980,
+     48417
+    ]
+   ],
+   "per_k": {
+    "1": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    },
+    "2": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    },
+    "3": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    },
+    "5": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    },
+    "10": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    }
+   },
+   "rr": 0.0,
+   "category": "right_doc_wrong_section"
+  },
+  {
+   "qid": "b0067",
+   "query": "Consider the Marketing and Transportation Services Agreement between Purolator Courier Ltd. and Parcelway Courier Systems Canada Ltd. (Dynamex Inc.); Is there an anti-assignment clause in this contract?",
+   "answerable": true,
+   "group": "benchmark",
+   "split": "test",
+   "confidence": 52.785682678222656,
+   "features": {
+    "raw_top": 52.785682678222656,
+    "norm_top": 0.3061003503990656,
+    "z_top": 14.9419439806809
+   },
+   "abstained": false,
+   "reason": "",
+   "top_hits": [
+    [
+     "cuad/DYNAMEXINC_06_06_1996-EX-10.4-TRANSPORTATION SERVICES AGREEMENT.txt",
+     0,
+     600,
+     0.0328
+    ],
+    [
+     "cuad/DYNAMEXINC_06_06_1996-EX-10.4-TRANSPORTATION SERVICES AGREEMENT.txt",
+     7829,
+     8101,
+     0.0318
+    ],
+    [
+     "cuad/DYNAMEXINC_06_06_1996-EX-10.4-TRANSPORTATION SERVICES AGREEMENT.txt",
+     3538,
+     3870,
+     0.0313
+    ]
+   ],
+   "gold": [
+    [
+     "cuad/DYNAMEXINC_06_06_1996-EX-10.4-TRANSPORTATION SERVICES AGREEMENT.txt",
+     38299,
+     38573
+    ]
+   ],
+   "per_k": {
+    "1": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    },
+    "2": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    },
+    "3": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    },
+    "5": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    },
+    "10": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    }
+   },
+   "rr": 0.0,
+   "category": "right_doc_wrong_section"
+  },
+  {
+   "qid": "b0071",
+   "query": "Consider the Marketing and Transportation Services Agreement between Purolator Courier Ltd. and Parcelway Courier Systems Canada Ltd. (Dynamex Inc.); What are the insurance requirements under this contract?",
+   "answerable": true,
+   "group": "benchmark",
+   "split": "test",
+   "confidence": 52.785682678222656,
+   "features": {
+    "raw_top": 52.785682678222656,
+    "norm_top": 0.31284432782867005,
+    "z_top": 15.292358619327713
+   },
+   "abstained": false,
+   "reason": "",
+   "top_hits": [
+    [
+     "cuad/DYNAMEXINC_06_06_1996-EX-10.4-TRANSPORTATION SERVICES AGREEMENT.txt",
+     0,
+     600,
+     0.0328
+    ],
+    [
+     "cuad/DYNAMEXINC_06_06_1996-EX-10.4-TRANSPORTATION SERVICES AGREEMENT.txt",
+     7829,
+     8101,
+     0.0318
+    ],
+    [
+     "cuad/DYNAMEXINC_06_06_1996-EX-10.4-TRANSPORTATION SERVICES AGREEMENT.txt",
+     604,
+     1033,
+     0.0315
+    ]
+   ],
+   "gold": [
+    [
+     "cuad/DYNAMEXINC_06_06_1996-EX-10.4-TRANSPORTATION SERVICES AGREEMENT.txt",
+     19106,
+     20201
+    ],
+    [
+     "cuad/DYNAMEXINC_06_06_1996-EX-10.4-TRANSPORTATION SERVICES AGREEMENT.txt",
+     20210,
+     20643
+    ],
+    [
+     "cuad/DYNAMEXINC_06_06_1996-EX-10.4-TRANSPORTATION SERVICES AGREEMENT.txt",
+     20883,
+     21314
+    ],
+    [
+     "cuad/DYNAMEXINC_06_06_1996-EX-10.4-TRANSPORTATION SERVICES AGREEMENT.txt",
+     21856,
+     22071
+    ]
+   ],
+   "per_k": {
+    "1": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    },
+    "2": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    },
+    "3": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    },
+    "5": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    },
+    "10": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    }
+   },
+   "rr": 0.0,
+   "category": "right_doc_wrong_section"
+  },
+  {
+   "qid": "b0075",
+   "query": "Consider the Co-Branding Agreement between PC Quote, Inc. and A.B. Watley, Inc. for Market Data Software; Is there an anti-assignment clause in this contract?",
+   "answerable": true,
+   "group": "benchmark",
+   "split": "test",
+   "confidence": 35.5958366394043,
+   "features": {
+    "raw_top": 35.5958366394043,
+    "norm_top": 0.2211351590692186,
+    "z_top": 11.019714039737456
+   },
+   "abstained": false,
+   "reason": "",
+   "top_hits": [
+    [
+     "cuad/PcquoteComInc_19990721_S-1A_EX-10.11_6377149_EX-10.11_Co-Branding Agreement1.txt",
+     3430,
+     3975,
+     0.0315
+    ],
+    [
+     "cuad/PcquoteComInc_19990721_S-1A_EX-10.11_6377149_EX-10.11_Co-Branding Agreement1.txt",
+     977,
+     1492,
+     0.0315
+    ],
+    [
+     "cuad/Loop Industries, Inc. - Marketing Agreement.txt",
+     30255,
+     30778,
+     0.0313
+    ]
+   ],
+   "gold": [
+    [
+     "cuad/PcquoteComInc_19990721_S-1A_EX-10.11_6377149_EX-10.11_Co-Branding Agreement1.txt",
+     14780,
+     14910
+    ]
+   ],
+   "per_k": {
+    "1": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    },
+    "2": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    },
+    "3": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    },
+    "5": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    },
+    "10": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    }
+   },
+   "rr": 0.0,
+   "category": "right_doc_wrong_section"
+  },
+  {
+   "qid": "b0081",
+   "query": "Consider the Promotion Agreement between Depomed, Inc. and King Pharmaceuticals, Inc. for Glumetza; Is there a non-compete clause in this contract?",
+   "answerable": true,
+   "group": "benchmark",
+   "split": "test",
+   "confidence": 24.91343116760254,
+   "features": {
+    "raw_top": 24.91343116760254,
+    "norm_top": 0.1702329072870841,
+    "z_top": 7.69354103384019
+   },
+   "abstained": true,
+   "reason": "no_relevant_passage",
+   "top_hits": [
+    [
+     "cuad/BICYCLETHERAPEUTICSPLC_03_10_2020-EX-10.11-SERVICE AGREEMENT.txt",
+     38116,
+     38474,
+     0.0328
+    ],
+    [
+     "cuad/BICYCLETHERAPEUTICSPLC_03_10_2020-EX-10.11-SERVICE AGREEMENT.txt",
+     41051,
+     41562,
+     0.032
+    ],
+    [
+     "cuad/KINGPHARMACEUTICALSINC_08_09_2006-EX-10.1-PROMOTION AGREEMENT.txt",
+     409,
+     981,
+     0.0311
+    ]
+   ],
+   "gold": [
+    [
+     "cuad/KINGPHARMACEUTICALSINC_08_09_2006-EX-10.1-PROMOTION AGREEMENT.txt",
+     28888,
+     29204
+    ]
+   ],
+   "per_k": {
+    "1": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 0.0,
+     "span_hit": 0.0
+    },
+    "2": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 0.0,
+     "span_hit": 0.0
+    },
+    "3": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    },
+    "5": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    },
+    "10": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    }
+   },
+   "rr": 0.0,
+   "category": "right_doc_wrong_section"
+  },
+  {
+   "qid": "b0083",
+   "query": "Consider the Promotion Agreement between Depomed, Inc. and King Pharmaceuticals, Inc. for Glumetza; Does this contract include any right of first refusal, right of first offer, or right of first negotiation?",
+   "answerable": true,
+   "group": "benchmark",
+   "split": "test",
+   "confidence": 22.05414581298828,
+   "features": {
+    "raw_top": 22.05414581298828,
+    "norm_top": 0.19627921902262124,
+    "z_top": 5.872299601612093
+   },
+   "abstained": true,
+   "reason": "no_relevant_passage",
+   "top_hits": [
+    [
+     "cuad/KINGPHARMACEUTICALSINC_08_09_2006-EX-10.1-PROMOTION AGREEMENT.txt",
+     149053,
+     149594,
+     0.0325
+    ],
+    [
+     "cuad/KINGPHARMACEUTICALSINC_08_09_2006-EX-10.1-PROMOTION AGREEMENT.txt",
+     148461,
+     149052,
+     0.031
+    ],
+    [
+     "cuad/KINGPHARMACEUTICALSINC_08_09_2006-EX-10.1-PROMOTION AGREEMENT.txt",
+     145585,
+     146183,
+     0.0308
+    ]
+   ],
+   "gold": [
+    [
+     "cuad/KINGPHARMACEUTICALSINC_08_09_2006-EX-10.1-PROMOTION AGREEMENT.txt",
+     144427,
+     146183
+    ],
+    [
+     "cuad/KINGPHARMACEUTICALSINC_08_09_2006-EX-10.1-PROMOTION AGREEMENT.txt",
+     147380,
+     147892
+    ],
+    [
+     "cuad/KINGPHARMACEUTICALSINC_08_09_2006-EX-10.1-PROMOTION AGREEMENT.txt",
+     148461,
+     149594
+    ]
+   ],
+   "per_k": {
+    "1": {
+     "precision": 1.0,
+     "recall": 0.1590708615113202,
+     "f1": 0.27447995941146625,
+     "doc_hit": 1.0,
+     "span_hit": 1.0
+    },
+    "2": {
+     "precision": 1.0,
+     "recall": 0.3328432813878271,
+     "f1": 0.49944848885947496,
+     "doc_hit": 1.0,
+     "span_hit": 1.0
+    },
+    "3": {
+     "precision": 1.0,
+     "recall": 0.5086739194354601,
+     "f1": 0.6743324887936075,
+     "doc_hit": 1.0,
+     "span_hit": 1.0
+    },
+    "5": {
+     "precision": 0.6216313330937837,
+     "recall": 0.5086739194354601,
+     "f1": 0.5595084087968952,
+     "doc_hit": 1.0,
+     "span_hit": 1.0
+    },
+    "10": {
+     "precision": 0.4228592983779706,
+     "recall": 0.659217877094972,
+     "f1": 0.5152246351832702,
+     "doc_hit": 1.0,
+     "span_hit": 1.0
+    }
+   },
+   "rr": 1.0,
+   "category": "success"
+  },
+  {
+   "qid": "b0086",
+   "query": "Consider the Promotion Agreement between Depomed, Inc. and King Pharmaceuticals, Inc. for Glumetza; Is there a minimum commitment required under this contract?",
+   "answerable": true,
+   "group": "benchmark",
+   "split": "test",
+   "confidence": 22.05414581298828,
+   "features": {
+    "raw_top": 22.05414581298828,
+    "norm_top": 0.2040363853044275,
+    "z_top": 6.774149499034134
+   },
+   "abstained": true,
+   "reason": "no_relevant_passage",
+   "top_hits": [
+    [
+     "cuad/KINGPHARMACEUTICALSINC_08_09_2006-EX-10.1-PROMOTION AGREEMENT.txt",
+     168715,
+     169255,
+     0.0328
+    ],
+    [
+     "cuad/KINGPHARMACEUTICALSINC_08_09_2006-EX-10.1-PROMOTION AGREEMENT.txt",
+     98607,
+     99086,
+     0.0323
+    ],
+    [
+     "cuad/KINGPHARMACEUTICALSINC_08_09_2006-EX-10.1-PROMOTION AGREEMENT.txt",
+     409,
+     981,
+     0.031
+    ]
+   ],
+   "gold": [
+    [
+     "cuad/KINGPHARMACEUTICALSINC_08_09_2006-EX-10.1-PROMOTION AGREEMENT.txt",
+     42251,
+     42711
+    ],
+    [
+     "cuad/KINGPHARMACEUTICALSINC_08_09_2006-EX-10.1-PROMOTION AGREEMENT.txt",
+     45281,
+     45804
+    ],
+    [
+     "cuad/KINGPHARMACEUTICALSINC_08_09_2006-EX-10.1-PROMOTION AGREEMENT.txt",
+     112969,
+     113347
+    ],
+    [
+     "cuad/KINGPHARMACEUTICALSINC_08_09_2006-EX-10.1-PROMOTION AGREEMENT.txt",
+     113354,
+     113644
+    ],
+    [
+     "cuad/KINGPHARMACEUTICALSINC_08_09_2006-EX-10.1-PROMOTION AGREEMENT.txt",
+     113652,
+     113911
+    ],
+    [
+     "cuad/KINGPHARMACEUTICALSINC_08_09_2006-EX-10.1-PROMOTION AGREEMENT.txt",
+     113917,
+     114282
+    ]
+   ],
+   "per_k": {
+    "1": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    },
+    "2": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    },
+    "3": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    },
+    "5": {
+     "precision": 0.4,
+     "recall": 0.4712087912087912,
+     "f1": 0.43269424823410696,
+     "doc_hit": 1.0,
+     "span_hit": 1.0
+    },
+    "10": {
+     "precision": 0.2019212657750989,
+     "recall": 0.4712087912087912,
+     "f1": 0.2827004219409283,
+     "doc_hit": 1.0,
+     "span_hit": 1.0
+    }
+   },
+   "rr": 0.25,
+   "category": "partial_span"
+  },
+  {
+   "qid": "b0090",
+   "query": "Consider the Promotion Agreement between Depomed, Inc. and King Pharmaceuticals, Inc. for Glumetza; Are there any services to be provided after the termination of this contract?",
+   "answerable": true,
+   "group": "benchmark",
+   "split": "test",
+   "confidence": 22.05414581298828,
+   "features": {
+    "raw_top": 22.05414581298828,
+    "norm_top": 0.22008254424920082,
+    "z_top": 5.548380825256007
+   },
+   "abstained": true,
+   "reason": "no_relevant_passage",
+   "top_hits": [
+    [
+     "cuad/KINGPHARMACEUTICALSINC_08_09_2006-EX-10.1-PROMOTION AGREEMENT.txt",
+     65585,
+     65961,
+     0.0315
+    ],
+    [
+     "cuad/KINGPHARMACEUTICALSINC_08_09_2006-EX-10.1-PROMOTION AGREEMENT.txt",
+     63634,
+     64074,
+     0.0313
+    ],
+    [
+     "cuad/Loop Industries, Inc. - Marketing Agreement.txt",
+     19366,
+     19842,
+     0.0299
+    ]
+   ],
+   "gold": [
+    [
+     "cuad/KINGPHARMACEUTICALSINC_08_09_2006-EX-10.1-PROMOTION AGREEMENT.txt",
+     103074,
+     103212
+    ],
+    [
+     "cuad/KINGPHARMACEUTICALSINC_08_09_2006-EX-10.1-PROMOTION AGREEMENT.txt",
+     105475,
+     105918
+    ],
+    [
+     "cuad/KINGPHARMACEUTICALSINC_08_09_2006-EX-10.1-PROMOTION AGREEMENT.txt",
+     151361,
+     152005
+    ]
+   ],
+   "per_k": {
+    "1": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    },
+    "2": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    },
+    "3": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    },
+    "5": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    },
+    "10": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    }
+   },
+   "rr": 0.0,
+   "category": "right_doc_wrong_section"
+  },
+  {
+   "qid": "b0093",
+   "query": "Consider the Promotion Agreement between Depomed, Inc. and King Pharmaceuticals, Inc. for Glumetza; Is there a covenant not to sue included in this contract?",
+   "answerable": true,
+   "group": "benchmark",
+   "split": "test",
+   "confidence": 22.05414581298828,
+   "features": {
+    "raw_top": 22.05414581298828,
+    "norm_top": 0.19100446131524684,
+    "z_top": 6.431944341023448
+   },
+   "abstained": true,
+   "reason": "no_relevant_passage",
+   "top_hits": [
+    [
+     "cuad/KINGPHARMACEUTICALSINC_08_09_2006-EX-10.1-PROMOTION AGREEMENT.txt",
+     66475,
+     66967,
+     0.0308
+    ],
+    [
+     "cuad/KINGPHARMACEUTICALSINC_08_09_2006-EX-10.1-PROMOTION AGREEMENT.txt",
+     409,
+     981,
+     0.0308
+    ],
+    [
+     "cuad/KINGPHARMACEUTICALSINC_08_09_2006-EX-10.1-PROMOTION AGREEMENT.txt",
+     65181,
+     65583,
+     0.0304
+    ]
+   ],
+   "gold": [
+    [
+     "cuad/KINGPHARMACEUTICALSINC_08_09_2006-EX-10.1-PROMOTION AGREEMENT.txt",
+     64934,
+     65583
+    ],
+    [
+     "cuad/KINGPHARMACEUTICALSINC_08_09_2006-EX-10.1-PROMOTION AGREEMENT.txt",
+     66237,
+     66474
+    ],
+    [
+     "cuad/KINGPHARMACEUTICALSINC_08_09_2006-EX-10.1-PROMOTION AGREEMENT.txt",
+     66571,
+     66967
+    ]
+   ],
+   "per_k": {
+    "1": {
+     "precision": 0.8048780487804879,
+     "recall": 0.3088923556942278,
+     "f1": 0.4464487034949267,
+     "doc_hit": 1.0,
+     "span_hit": 1.0
+    },
+    "2": {
+     "precision": 0.37218045112781956,
+     "recall": 0.3088923556942278,
+     "f1": 0.3375959079283888,
+     "doc_hit": 1.0,
+     "span_hit": 1.0
+    },
+    "3": {
+     "precision": 0.5443383356070941,
+     "recall": 0.6224648985959438,
+     "f1": 0.5807860262008733,
+     "doc_hit": 1.0,
+     "span_hit": 1.0
+    },
+    "5": {
+     "precision": 0.30527926549349654,
+     "recall": 0.6224648985959438,
+     "f1": 0.40965092402464065,
+     "doc_hit": 1.0,
+     "span_hit": 1.0
+    },
+    "10": {
+     "precision": 0.15025418941818866,
+     "recall": 0.6224648985959438,
+     "f1": 0.24207492795389046,
+     "doc_hit": 1.0,
+     "span_hit": 1.0
+    }
+   },
+   "rr": 1.0,
+   "category": "success"
+  },
+  {
+   "qid": "b0095",
+   "query": "Consider the Gas Transportation Agreement between PennTex North Louisiana Operating, LLC and MRD Operating LLC; What is the renewal term for this contract?",
+   "answerable": true,
+   "group": "benchmark",
+   "split": "test",
+   "confidence": 43.30397415161133,
+   "features": {
+    "raw_top": 43.30397415161133,
+    "norm_top": 0.21554679223707185,
+    "z_top": 13.616866339881446
+   },
+   "abstained": false,
+   "reason": "",
+   "top_hits": [
+    [
+     "cuad/PenntexMidstreamPartnersLp_20150416_S-1A_EX-10.4_9042833_EX-10.4_Transportation Agreement.txt",
+     0,
+     525,
+     0.0328
+    ],
+    [
+     "cuad/PenntexMidstreamPartnersLp_20150416_S-1A_EX-10.4_9042833_EX-10.4_Transportation Agreement.txt",
+     32330,
+     32875,
+     0.0318
+    ],
+    [
+     "cuad/PenntexMidstreamPartnersLp_20150416_S-1A_EX-10.4_9042833_EX-10.4_Transportation Agreement.txt",
+     50302,
+     50894,
+     0.031
+    ]
+   ],
+   "gold": [
+    [
+     "cuad/PenntexMidstreamPartnersLp_20150416_S-1A_EX-10.4_9042833_EX-10.4_Transportation Agreement.txt",
+     49279,
+     49722
+    ]
+   ],
+   "per_k": {
+    "1": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    },
+    "2": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    },
+    "3": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    },
+    "5": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    },
+    "10": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    }
+   },
+   "rr": 0.0,
+   "category": "right_doc_wrong_section"
+  },
+  {
+   "qid": "b0098",
+   "query": "Consider the Gas Transportation Agreement between PennTex North Louisiana Operating, LLC and MRD Operating LLC; Is there an anti-assignment clause in this contract?",
+   "answerable": true,
+   "group": "benchmark",
+   "split": "test",
+   "confidence": 43.30397415161133,
+   "features": {
+    "raw_top": 43.30397415161133,
+    "norm_top": 0.2636063645557618,
+    "z_top": 13.725102487755548
+   },
+   "abstained": false,
+   "reason": "",
+   "top_hits": [
+    [
+     "cuad/PenntexMidstreamPartnersLp_20150416_S-1A_EX-10.4_9042833_EX-10.4_Transportation Agreement.txt",
+     0,
+     525,
+     0.0328
+    ],
+    [
+     "cuad/PenntexMidstreamPartnersLp_20150416_S-1A_EX-10.4_9042833_EX-10.4_Transportation Agreement.txt",
+     45999,
+     46599,
+     0.0315
+    ],
+    [
+     "cuad/PenntexMidstreamPartnersLp_20150416_S-1A_EX-10.4_9042833_EX-10.4_Transportation Agreement.txt",
+     50302,
+     50894,
+     0.0308
+    ]
+   ],
+   "gold": [
+    [
+     "cuad/PenntexMidstreamPartnersLp_20150416_S-1A_EX-10.4_9042833_EX-10.4_Transportation Agreement.txt",
+     45699,
+     45974
+    ]
+   ],
+   "per_k": {
+    "1": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    },
+    "2": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    },
+    "3": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    },
+    "5": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    },
+    "10": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    }
+   },
+   "rr": 0.0,
+   "category": "right_doc_wrong_section"
+  },
+  {
+   "qid": "b0103",
+   "query": "Consider the Gas Transportation Agreement between PennTex North Louisiana Operating, LLC and MRD Operating LLC; Is there a covenant not to sue included in this contract?",
+   "answerable": true,
+   "group": "benchmark",
+   "split": "test",
+   "confidence": 43.30397415161133,
+   "features": {
+    "raw_top": 43.30397415161133,
+    "norm_top": 0.2651431003468199,
+    "z_top": 14.02174573124019
+   },
+   "abstained": false,
+   "reason": "",
+   "top_hits": [
+    [
+     "cuad/PenntexMidstreamPartnersLp_20150416_S-1A_EX-10.4_9042833_EX-10.4_Transportation Agreement.txt",
+     0,
+     525,
+     0.0325
+    ],
+    [
+     "cuad/PenntexMidstreamPartnersLp_20150416_S-1A_EX-10.4_9042833_EX-10.4_Transportation Agreement.txt",
+     32330,
+     32875,
+     0.032
+    ],
+    [
+     "cuad/PenntexMidstreamPartnersLp_20150416_S-1A_EX-10.4_9042833_EX-10.4_Transportation Agreement.txt",
+     527,
+     1108,
+     0.0318
+    ]
+   ],
+   "gold": [
+    [
+     "cuad/PenntexMidstreamPartnersLp_20150416_S-1A_EX-10.4_9042833_EX-10.4_Transportation Agreement.txt",
+     38269,
+     38959
+    ]
+   ],
+   "per_k": {
+    "1": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    },
+    "2": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    },
+    "3": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    },
+    "5": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    },
+    "10": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    }
+   },
+   "rr": 0.0,
+   "category": "right_doc_wrong_section"
+  },
+  {
+   "qid": "b0104",
+   "query": "Consider the Endorsement Agreement between ABG-Shaq, LLC and Papa John's International, Inc.; What is the expiration date of this contract?",
+   "answerable": true,
+   "group": "benchmark",
+   "split": "test",
+   "confidence": 34.466957092285156,
+   "features": {
+    "raw_top": 34.466957092285156,
+    "norm_top": 0.2865055297024033,
+    "z_top": 8.665136862098056
+   },
+   "abstained": false,
+   "reason": "",
+   "top_hits": [
+    [
+     "cuad/PapaJohnsInternationalInc_20190617_8-K_EX-10.1_11707365_EX-10.1_Endorsement Agreement.txt",
+     47413,
+     48013,
+     0.0325
+    ],
+    [
+     "cuad/PapaJohnsInternationalInc_20190617_8-K_EX-10.1_11707365_EX-10.1_Endorsement Agreement.txt",
+     2304,
+     2608,
+     0.0318
+    ],
+    [
+     "cuad/PapaJohnsInternationalInc_20190617_8-K_EX-10.1_11707365_EX-10.1_Endorsement Agreement.txt",
+     0,
+     504,
+     0.0315
+    ]
+   ],
+   "gold": [
+    [
+     "cuad/PapaJohnsInternationalInc_20190617_8-K_EX-10.1_11707365_EX-10.1_Endorsement Agreement.txt",
+     3388,
+     3545
+    ]
+   ],
+   "per_k": {
+    "1": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    },
+    "2": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    },
+    "3": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    },
+    "5": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    },
+    "10": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    }
+   },
+   "rr": 0.0,
+   "category": "right_doc_wrong_section"
+  },
+  {
+   "qid": "b0109",
+   "query": "Consider the Endorsement Agreement between ABG-Shaq, LLC and Papa John's International, Inc.; Is there a non-disparagement clause in this contract?",
+   "answerable": true,
+   "group": "benchmark",
+   "split": "test",
+   "confidence": 32.485572814941406,
+   "features": {
+    "raw_top": 32.485572814941406,
+    "norm_top": 0.22397830635233862,
+    "z_top": 10.434920807987378
+   },
+   "abstained": false,
+   "reason": "",
+   "top_hits": [
+    [
+     "cuad/PapaJohnsInternationalInc_20190617_8-K_EX-10.1_11707365_EX-10.1_Endorsement Agreement.txt",
+     0,
+     504,
+     0.0328
+    ],
+    [
+     "cuad/PapaJohnsInternationalInc_20190617_8-K_EX-10.1_11707365_EX-10.1_Endorsement Agreement.txt",
+     12951,
+     13349,
+     0.0318
+    ],
+    [
+     "cuad/PapaJohnsInternationalInc_20190617_8-K_EX-10.1_11707365_EX-10.1_Endorsement Agreement.txt",
+     1100,
+     1681,
+     0.0308
+    ]
+   ],
+   "gold": [
+    [
+     "cuad/PapaJohnsInternationalInc_20190617_8-K_EX-10.1_11707365_EX-10.1_Endorsement Agreement.txt",
+     13350,
+     13670
+    ],
+    [
+     "cuad/PapaJohnsInternationalInc_20190617_8-K_EX-10.1_11707365_EX-10.1_Endorsement Agreement.txt",
+     61086,
+     61257
+    ]
+   ],
+   "per_k": {
+    "1": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    },
+    "2": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    },
+    "3": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    },
+    "5": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    },
+    "10": {
+     "precision": 0.09199925051527075,
+     "recall": 1.0,
+     "f1": 0.16849691146190804,
+     "doc_hit": 1.0,
+     "span_hit": 1.0
+    }
+   },
+   "rr": 0.16666666666666666,
+   "category": "right_doc_wrong_section"
+  },
+  {
+   "qid": "b0112",
+   "query": "Consider the Endorsement Agreement between ABG-Shaq, LLC and Papa John's International, Inc.; Does this contract include any volume restrictions?",
+   "answerable": true,
+   "group": "benchmark",
+   "split": "test",
+   "confidence": 34.62208557128906,
+   "features": {
+    "raw_top": 34.62208557128906,
+    "norm_top": 0.23571443041130685,
+    "z_top": 9.507377692031609
+   },
+   "abstained": false,
+   "reason": "",
+   "top_hits": [
+    [
+     "cuad/PapaJohnsInternationalInc_20190617_8-K_EX-10.1_11707365_EX-10.1_Endorsement Agreement.txt",
+     0,
+     504,
+     0.0328
+    ],
+    [
+     "cuad/PapaJohnsInternationalInc_20190617_8-K_EX-10.1_11707365_EX-10.1_Endorsement Agreement.txt",
+     12951,
+     13349,
+     0.0323
+    ],
+    [
+     "cuad/PapaJohnsInternationalInc_20190617_8-K_EX-10.1_11707365_EX-10.1_Endorsement Agreement.txt",
+     7247,
+     7808,
+     0.031
+    ]
+   ],
+   "gold": [
+    [
+     "cuad/PapaJohnsInternationalInc_20190617_8-K_EX-10.1_11707365_EX-10.1_Endorsement Agreement.txt",
+     17729,
+     17939
+    ]
+   ],
+   "per_k": {
+    "1": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    },
+    "2": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    },
+    "3": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    },
+    "5": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    },
+    "10": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    }
+   },
+   "rr": 0.0,
+   "category": "right_doc_wrong_section"
+  },
+  {
+   "qid": "b0114",
+   "query": "Consider the Endorsement Agreement between ABG-Shaq, LLC and Papa John's International, Inc.; What licenses are granted under this contract?",
+   "answerable": true,
+   "group": "benchmark",
+   "split": "test",
+   "confidence": 32.485572814941406,
+   "features": {
+    "raw_top": 32.485572814941406,
+    "norm_top": 0.32545473251091717,
+    "z_top": 9.022720695888678
+   },
+   "abstained": false,
+   "reason": "",
+   "top_hits": [
+    [
+     "cuad/PapaJohnsInternationalInc_20190617_8-K_EX-10.1_11707365_EX-10.1_Endorsement Agreement.txt",
+     3851,
+     4440,
+     0.032
+    ],
+    [
+     "cuad/PapaJohnsInternationalInc_20190617_8-K_EX-10.1_11707365_EX-10.1_Endorsement Agreement.txt",
+     1100,
+     1681,
+     0.031
+    ],
+    [
+     "cuad/PapaJohnsInternationalInc_20190617_8-K_EX-10.1_11707365_EX-10.1_Endorsement Agreement.txt",
+     37735,
+     38158,
+     0.031
+    ]
+   ],
+   "gold": [
+    [
+     "cuad/PapaJohnsInternationalInc_20190617_8-K_EX-10.1_11707365_EX-10.1_Endorsement Agreement.txt",
+     3851,
+     4268
+    ],
+    [
+     "cuad/PapaJohnsInternationalInc_20190617_8-K_EX-10.1_11707365_EX-10.1_Endorsement Agreement.txt",
+     28102,
+     28889
+    ]
+   ],
+   "per_k": {
+    "1": {
+     "precision": 0.7079796264855688,
+     "recall": 0.34634551495016613,
+     "f1": 0.46514221974344677,
+     "doc_hit": 1.0,
+     "span_hit": 1.0
+    },
+    "2": {
+     "precision": 0.3564102564102564,
+     "recall": 0.34634551495016613,
+     "f1": 0.35130581297388375,
+     "doc_hit": 1.0,
+     "span_hit": 1.0
+    },
+    "3": {
+     "precision": 0.2617702448210923,
+     "recall": 0.34634551495016613,
+     "f1": 0.2981766178047909,
+     "doc_hit": 1.0,
+     "span_hit": 1.0
+    },
+    "5": {
+     "precision": 0.1546162402669633,
+     "recall": 0.34634551495016613,
+     "f1": 0.2137913355549859,
+     "doc_hit": 1.0,
+     "span_hit": 1.0
+    },
+    "10": {
+     "precision": 0.17249177631578946,
+     "recall": 0.696843853820598,
+     "f1": 0.27653263019116675,
+     "doc_hit": 1.0,
+     "span_hit": 1.0
+    }
+   },
+   "rr": 1.0,
+   "category": "partial_span"
+  },
+  {
+   "qid": "b0117",
+   "query": "Consider the Endorsement Agreement between ABG-Shaq, LLC and Papa John's International, Inc.; Are there any services to be provided after the termination of this contract?",
+   "answerable": true,
+   "group": "benchmark",
+   "split": "test",
+   "confidence": 34.80147933959961,
+   "features": {
+    "raw_top": 34.80147933959961,
+    "norm_top": 0.28957615860154284,
+    "z_top": 8.601162685795838
+   },
+   "abstained": false,
+   "reason": "",
+   "top_hits": [
+    [
+     "cuad/PapaJohnsInternationalInc_20190617_8-K_EX-10.1_11707365_EX-10.1_Endorsement Agreement.txt",
+     0,
+     504,
+     0.032
+    ],
+    [
+     "cuad/PapaJohnsInternationalInc_20190617_8-K_EX-10.1_11707365_EX-10.1_Endorsement Agreement.txt",
+     45816,
+     46035,
+     0.0315
+    ],
+    [
+     "cuad/PapaJohnsInternationalInc_20190617_8-K_EX-10.1_11707365_EX-10.1_Endorsement Agreement.txt",
+     1100,
+     1681,
+     0.031
+    ]
+   ],
+   "gold": [
+    [
+     "cuad/PapaJohnsInternationalInc_20190617_8-K_EX-10.1_11707365_EX-10.1_Endorsement Agreement.txt",
+     47413,
+     48223
+    ],
+    [
+     "cuad/PapaJohnsInternationalInc_20190617_8-K_EX-10.1_11707365_EX-10.1_Endorsement Agreement.txt",
+     51519,
+     52259
+    ]
+   ],
+   "per_k": {
+    "1": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    },
+    "2": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    },
+    "3": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    },
+    "5": {
+     "precision": 0.30318342597271347,
+     "recall": 0.3870967741935484,
+     "f1": 0.3400396712949844,
+     "doc_hit": 1.0,
+     "span_hit": 1.0
+    },
+    "10": {
+     "precision": 0.12908777969018934,
+     "recall": 0.3870967741935484,
+     "f1": 0.1936108422071636,
+     "doc_hit": 1.0,
+     "span_hit": 1.0
+    }
+   },
+   "rr": 0.25,
+   "category": "partial_span"
+  },
+  {
+   "qid": "b0126",
+   "query": "Consider the Endorsement Agreement between Holiday RV Superstores, Inc. and Affinity Group, Inc. for Good Sam Branding; What is the governing law for this contract?",
+   "answerable": true,
+   "group": "benchmark",
+   "split": "test",
+   "confidence": 32.36103820800781,
+   "features": {
+    "raw_top": 32.36103820800781,
+    "norm_top": 0.18043511071491103,
+    "z_top": 9.446088583825412
+   },
+   "abstained": false,
+   "reason": "",
+   "top_hits": [
+    [
+     "cuad/DeltathreeInc_19991102_S-1A_EX-10.19_6227850_EX-10.19_Co-Branding Agreement_ Service Agreement.txt",
+     26053,
+     26517,
+     0.0323
+    ],
+    [
+     "cuad/DYNAMEXINC_06_06_1996-EX-10.4-TRANSPORTATION SERVICES AGREEMENT.txt",
+     43794,
+     44274,
+     0.0315
+    ],
+    [
+     "cuad/ON2TECHNOLOGIES,INC_11_17_2006-EX-10.3-SUPPORT AND MAINTENANCE AGREEMENT.txt",
+     30507,
+     30921,
+     0.031
+    ]
+   ],
+   "gold": [
+    [
+     "cuad/HOLIDAYRVSUPERSTORESINC_04_15_2002-EX-10.13-ENDORSEMENT AGREEMENT.txt",
+     10347,
+     10528
+    ]
+   ],
+   "per_k": {
+    "1": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 0.0,
+     "span_hit": 0.0
+    },
+    "2": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 0.0,
+     "span_hit": 0.0
+    },
+    "3": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 0.0,
+     "span_hit": 0.0
+    },
+    "5": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 0.0,
+     "span_hit": 0.0
+    },
+    "10": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    }
+   },
+   "rr": 0.0,
+   "category": "wrong_document"
+  },
+  {
+   "qid": "b0127",
+   "query": "Consider the Endorsement Agreement between Holiday RV Superstores, Inc. and Affinity Group, Inc. for Good Sam Branding; Can this contract be terminated for convenience, and under what conditions?",
+   "answerable": true,
+   "group": "benchmark",
+   "split": "test",
+   "confidence": 35.62158203125,
+   "features": {
+    "raw_top": 35.62158203125,
+    "norm_top": 0.18629268150600076,
+    "z_top": 9.647440252630991
+   },
+   "abstained": false,
+   "reason": "",
+   "top_hits": [
+    [
+     "cuad/HOLIDAYRVSUPERSTORESINC_04_15_2002-EX-10.13-ENDORSEMENT AGREEMENT.txt",
+     991,
+     1576,
+     0.0315
+    ],
+    [
+     "cuad/BICYCLETHERAPEUTICSPLC_03_10_2020-EX-10.11-SERVICE AGREEMENT.txt",
+     21739,
+     22291,
+     0.0313
+    ],
+    [
+     "cuad/BICYCLETHERAPEUTICSPLC_03_10_2020-EX-10.11-SERVICE AGREEMENT.txt",
+     18822,
+     19234,
+     0.0308
+    ]
+   ],
+   "gold": [
+    [
+     "cuad/HOLIDAYRVSUPERSTORESINC_04_15_2002-EX-10.13-ENDORSEMENT AGREEMENT.txt",
+     5116,
+     5490
+    ]
+   ],
+   "per_k": {
+    "1": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    },
+    "2": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    },
+    "3": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    },
+    "5": {
+     "precision": 0.146609172873383,
+     "recall": 1.0,
+     "f1": 0.25572649572649575,
+     "doc_hit": 1.0,
+     "span_hit": 1.0
+    },
+    "10": {
+     "precision": 0.0728051391862955,
+     "recall": 1.0,
+     "f1": 0.13572854291417163,
+     "doc_hit": 1.0,
+     "span_hit": 1.0
+    }
+   },
+   "rr": 0.25,
+   "category": "covered_low_precision"
+  },
+  {
+   "qid": "b0134",
+   "query": "Consider the Business Affiliate Agreement between Dr. George D. Green and UNION DENTAL CORP.; What are the audit rights under this contract?",
+   "answerable": true,
+   "group": "benchmark",
+   "split": "test",
+   "confidence": 52.859413146972656,
+   "features": {
+    "raw_top": 52.859413146972656,
+    "norm_top": 0.27523295167032946,
+    "z_top": 16.531732984131963
+   },
+   "abstained": false,
+   "reason": "",
+   "top_hits": [
+    [
+     "cuad/UnionDentalHoldingsInc_20050204_8-KA_EX-10_3345577_EX-10_Affiliate Agreement.txt",
+     0,
+     512,
+     0.0325
+    ],
+    [
+     "cuad/UnionDentalHoldingsInc_20050204_8-KA_EX-10_3345577_EX-10_Affiliate Agreement.txt",
+     13143,
+     13632,
+     0.0325
+    ],
+    [
+     "cuad/UnionDentalHoldingsInc_20050204_8-KA_EX-10_3345577_EX-10_Affiliate Agreement.txt",
+     13633,
+     14083,
+     0.0315
+    ]
+   ],
+   "gold": [
+    [
+     "cuad/UnionDentalHoldingsInc_20050204_8-KA_EX-10_3345577_EX-10_Affiliate Agreement.txt",
+     3636,
+     4076
+    ]
+   ],
+   "per_k": {
+    "1": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    },
+    "2": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    },
+    "3": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    },
+    "5": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    },
+    "10": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    }
+   },
+   "rr": 0.0,
+   "category": "right_doc_wrong_section"
+  },
+  {
+   "qid": "b0139",
+   "query": "Consider the Support and Maintenance Agreement between On2 Technologies, Inc. and Wildform, Inc.; How is intellectual property ownership assigned in this contract?",
+   "answerable": true,
+   "group": "benchmark",
+   "split": "test",
+   "confidence": 40.54215621948242,
+   "features": {
+    "raw_top": 40.54215621948242,
+    "norm_top": 0.2512928673276331,
+    "z_top": 9.626631754189393
+   },
+   "abstained": false,
+   "reason": "",
+   "top_hits": [
+    [
+     "cuad/ON2TECHNOLOGIES,INC_11_17_2006-EX-10.3-SUPPORT AND MAINTENANCE AGREEMENT.txt",
+     22200,
+     22687,
+     0.0328
+    ],
+    [
+     "cuad/ON2TECHNOLOGIES,INC_11_17_2006-EX-10.3-SUPPORT AND MAINTENANCE AGREEMENT.txt",
+     23481,
+     23919,
+     0.0323
+    ],
+    [
+     "cuad/ON2TECHNOLOGIES,INC_11_17_2006-EX-10.3-SUPPORT AND MAINTENANCE AGREEMENT.txt",
+     4518,
+     5087,
+     0.0317
+    ]
+   ],
+   "gold": [
+    [
+     "cuad/ON2TECHNOLOGIES,INC_11_17_2006-EX-10.3-SUPPORT AND MAINTENANCE AGREEMENT.txt",
+     22240,
+     22686
+    ]
+   ],
+   "per_k": {
+    "1": {
+     "precision": 0.9158110882956879,
+     "recall": 1.0,
+     "f1": 0.9560557341907825,
+     "doc_hit": 1.0,
+     "span_hit": 1.0
+    },
+    "2": {
+     "precision": 0.4821621621621622,
+     "recall": 1.0,
+     "f1": 0.650619985412108,
+     "doc_hit": 1.0,
+     "span_hit": 1.0
+    },
+    "3": {
+     "precision": 0.29852744310575635,
+     "recall": 1.0,
+     "f1": 0.4597938144329897,
+     "doc_hit": 1.0,
+     "span_hit": 1.0
+    },
+    "5": {
+     "precision": 0.1919104991394148,
+     "recall": 1.0,
+     "f1": 0.3220216606498195,
+     "doc_hit": 1.0,
+     "span_hit": 1.0
+    },
+    "10": {
+     "precision": 0.09118789613575956,
+     "recall": 1.0,
+     "f1": 0.16713509462244708,
+     "doc_hit": 1.0,
+     "span_hit": 1.0
+    }
+   },
+   "rr": 1.0,
+   "category": "covered_low_precision"
+  },
+  {
+   "qid": "b0148",
+   "query": "Consider the Walabot HOME Reseller Agreement between Vayyar Imaging Ltd. and Inde Living Holdings, Inc.; What is the notice period required to terminate the renewal?",
+   "answerable": true,
+   "group": "benchmark",
+   "split": "test",
+   "confidence": 48.91234588623047,
+   "features": {
+    "raw_top": 48.91234588623047,
+    "norm_top": 0.16566413471598349,
+    "z_top": 10.789859313110924
+   },
+   "abstained": false,
+   "reason": "",
+   "top_hits": [
+    [
+     "cuad/HealthcareIntegratedTechnologiesInc_20190812_8-K_EX-10.1_11776966_EX-10.1_Reseller Agreement.txt",
+     13434,
+     13737,
+     0.0328
+    ],
+    [
+     "cuad/HOLIDAYRVSUPERSTORESINC_04_15_2002-EX-10.13-ENDORSEMENT AGREEMENT.txt",
+     5116,
+     5680,
+     0.0315
+    ],
+    [
+     "cuad/DUOSTECHNOLOGIESGROUP,INC_04_21_2009-EX-10.1-STRATEGIC ALLIANCE AGREEMENT.txt",
+     18727,
+     19256,
+     0.0315
+    ]
+   ],
+   "gold": [
+    [
+     "cuad/HealthcareIntegratedTechnologiesInc_20190812_8-K_EX-10.1_11776966_EX-10.1_Reseller Agreement.txt",
+     13593,
+     13737
+    ]
+   ],
+   "per_k": {
+    "1": {
+     "precision": 0.4752475247524752,
+     "recall": 1.0,
+     "f1": 0.6442953020134228,
+     "doc_hit": 1.0,
+     "span_hit": 1.0
+    },
+    "2": {
+     "precision": 0.16608996539792387,
+     "recall": 1.0,
+     "f1": 0.28486646884273,
+     "doc_hit": 1.0,
+     "span_hit": 1.0
+    },
+    "3": {
+     "precision": 0.10315186246418338,
+     "recall": 1.0,
+     "f1": 0.18701298701298702,
+     "doc_hit": 1.0,
+     "span_hit": 1.0
+    },
+    "5": {
+     "precision": 0.05865580448065173,
+     "recall": 1.0,
+     "f1": 0.11081185071181224,
+     "doc_hit": 1.0,
+     "span_hit": 1.0
+    },
+    "10": {
+     "precision": 0.031135135135135134,
+     "recall": 1.0,
+     "f1": 0.06039001887188089,
+     "doc_hit": 1.0,
+     "span_hit": 1.0
+    }
+   },
+   "rr": 1.0,
+   "category": "covered_low_precision"
+  },
+  {
+   "qid": "b0149",
+   "query": "Consider the Walabot HOME Reseller Agreement between Vayyar Imaging Ltd. and Inde Living Holdings, Inc.; What is the governing law for this contract?",
+   "answerable": true,
+   "group": "benchmark",
+   "split": "test",
+   "confidence": 36.89634323120117,
+   "features": {
+    "raw_top": 36.89634323120117,
+    "norm_top": 0.20985531324222217,
+    "z_top": 11.197817739265487
+   },
+   "abstained": false,
+   "reason": "",
+   "top_hits": [
+    [
+     "cuad/DeltathreeInc_19991102_S-1A_EX-10.19_6227850_EX-10.19_Co-Branding Agreement_ Service Agreement.txt",
+     26053,
+     26517,
+     0.0323
+    ],
+    [
+     "cuad/HealthcareIntegratedTechnologiesInc_20190812_8-K_EX-10.1_11776966_EX-10.1_Reseller Agreement.txt",
+     19144,
+     19690,
+     0.0313
+    ],
+    [
+     "cuad/DYNAMEXINC_06_06_1996-EX-10.4-TRANSPORTATION SERVICES AGREEMENT.txt",
+     43794,
+     44274,
+     0.0313
+    ]
+   ],
+   "gold": [
+    [
+     "cuad/HealthcareIntegratedTechnologiesInc_20190812_8-K_EX-10.1_11776966_EX-10.1_Reseller Agreement.txt",
+     19144,
+     19603
+    ]
+   ],
+   "per_k": {
+    "1": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 0.0,
+     "span_hit": 0.0
+    },
+    "2": {
+     "precision": 0.45445544554455447,
+     "recall": 1.0,
+     "f1": 0.6249149081007489,
+     "doc_hit": 1.0,
+     "span_hit": 1.0
+    },
+    "3": {
+     "precision": 0.3080536912751678,
+     "recall": 1.0,
+     "f1": 0.4710107747562852,
+     "doc_hit": 1.0,
+     "span_hit": 1.0
+    },
+    "5": {
+     "precision": 0.18796068796068796,
+     "recall": 1.0,
+     "f1": 0.3164426059979318,
+     "doc_hit": 1.0,
+     "span_hit": 1.0
+    },
+    "10": {
+     "precision": 0.09695817490494296,
+     "recall": 1.0,
+     "f1": 0.17677642980935876,
+     "doc_hit": 1.0,
+     "span_hit": 1.0
+    }
+   },
+   "rr": 0.5,
+   "category": "covered_low_precision"
+  },
+  {
+   "qid": "b0150",
+   "query": "Consider the Walabot HOME Reseller Agreement between Vayyar Imaging Ltd. and Inde Living Holdings, Inc.; Can this contract be terminated for convenience, and under what conditions?",
+   "answerable": true,
+   "group": "benchmark",
+   "split": "test",
+   "confidence": 36.89634323120117,
+   "features": {
+    "raw_top": 36.89634323120117,
+    "norm_top": 0.19659073789533069,
+    "z_top": 10.492188038137442
+   },
+   "abstained": false,
+   "reason": "",
+   "top_hits": [
+    [
+     "cuad/HealthcareIntegratedTechnologiesInc_20190812_8-K_EX-10.1_11776966_EX-10.1_Reseller Agreement.txt",
+     13434,
+     13737,
+     0.0318
+    ],
+    [
+     "cuad/HealthcareIntegratedTechnologiesInc_20190812_8-K_EX-10.1_11776966_EX-10.1_Reseller Agreement.txt",
+     21976,
+     22288,
+     0.0308
+    ],
+    [
+     "cuad/Loop Industries, Inc. - Marketing Agreement.txt",
+     19366,
+     19842,
+     0.0304
+    ]
+   ],
+   "gold": [
+    [
+     "cuad/HealthcareIntegratedTechnologiesInc_20190812_8-K_EX-10.1_11776966_EX-10.1_Reseller Agreement.txt",
+     13593,
+     13737
+    ]
+   ],
+   "per_k": {
+    "1": {
+     "precision": 0.4752475247524752,
+     "recall": 1.0,
+     "f1": 0.6442953020134228,
+     "doc_hit": 1.0,
+     "span_hit": 1.0
+    },
+    "2": {
+     "precision": 0.23414634146341465,
+     "recall": 1.0,
+     "f1": 0.37944664031620556,
+     "doc_hit": 1.0,
+     "span_hit": 1.0
+    },
+    "3": {
+     "precision": 0.13198900091659027,
+     "recall": 1.0,
+     "f1": 0.2331983805668016,
+     "doc_hit": 1.0,
+     "span_hit": 1.0
+    },
+    "5": {
+     "precision": 0.06966618287373004,
+     "recall": 1.0,
+     "f1": 0.13025780189959296,
+     "doc_hit": 1.0,
+     "span_hit": 1.0
+    },
+    "10": {
+     "precision": 0.030214015946286196,
+     "recall": 1.0,
+     "f1": 0.05865580448065173,
+     "doc_hit": 1.0,
+     "span_hit": 1.0
+    }
+   },
+   "rr": 1.0,
+   "category": "covered_low_precision"
+  },
+  {
+   "qid": "b0152",
+   "query": "Consider the Walabot HOME Reseller Agreement between Vayyar Imaging Ltd. and Inde Living Holdings, Inc.; What licenses are granted under this contract?",
+   "answerable": true,
+   "group": "benchmark",
+   "split": "test",
+   "confidence": 36.89634323120117,
+   "features": {
+    "raw_top": 36.89634323120117,
+    "norm_top": 0.25043704084689034,
+    "z_top": 12.942199057119272
+   },
+   "abstained": false,
+   "reason": "",
+   "top_hits": [
+    [
+     "cuad/DUOSTECHNOLOGIESGROUP,INC_04_21_2009-EX-10.1-STRATEGIC ALLIANCE AGREEMENT.txt",
+     13912,
+     14390,
+     0.0315
+    ],
+    [
+     "cuad/KINGPHARMACEUTICALSINC_08_09_2006-EX-10.1-PROMOTION AGREEMENT.txt",
+     132937,
+     133537,
+     0.0301
+    ],
+    [
+     "cuad/DUOSTECHNOLOGIESGROUP,INC_04_21_2009-EX-10.1-STRATEGIC ALLIANCE AGREEMENT.txt",
+     18241,
+     18726,
+     0.0301
+    ]
+   ],
+   "gold": [
+    [
+     "cuad/HealthcareIntegratedTechnologiesInc_20190812_8-K_EX-10.1_11776966_EX-10.1_Reseller Agreement.txt",
+     2109,
+     2426
+    ]
+   ],
+   "per_k": {
+    "1": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 0.0,
+     "span_hit": 0.0
+    },
+    "2": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 0.0,
+     "span_hit": 0.0
+    },
+    "3": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 0.0,
+     "span_hit": 0.0
+    },
+    "5": {
+     "precision": 0.11801935964259122,
+     "recall": 1.0,
+     "f1": 0.21112221112221116,
+     "doc_hit": 1.0,
+     "span_hit": 1.0
+    },
+    "10": {
+     "precision": 0.06392417826174632,
+     "recall": 1.0,
+     "f1": 0.12016679302501894,
+     "doc_hit": 1.0,
+     "span_hit": 1.0
+    }
+   },
+   "rr": 0.25,
+   "category": "covered_low_precision"
+  },
+  {
+   "qid": "b0154",
+   "query": "Consider the Walabot HOME Reseller Agreement between Vayyar Imaging Ltd. and Inde Living Holdings, Inc.; Are there any services to be provided after the termination of this contract?",
+   "answerable": true,
+   "group": "benchmark",
+   "split": "test",
+   "confidence": 36.89634323120117,
+   "features": {
+    "raw_top": 36.89634323120117,
+    "norm_top": 0.22002364624841128,
+    "z_top": 11.012476473934985
+   },
+   "abstained": false,
+   "reason": "",
+   "top_hits": [
+    [
+     "cuad/HealthcareIntegratedTechnologiesInc_20190812_8-K_EX-10.1_11776966_EX-10.1_Reseller Agreement.txt",
+     12863,
+     13433,
+     0.0313
+    ],
+    [
+     "cuad/Loop Industries, Inc. - Marketing Agreement.txt",
+     19366,
+     19842,
+     0.0308
+    ],
+    [
+     "cuad/HealthcareIntegratedTechnologiesInc_20190812_8-K_EX-10.1_11776966_EX-10.1_Reseller Agreement.txt",
+     0,
+     540,
+     0.0297
+    ]
+   ],
+   "gold": [
+    [
+     "cuad/HealthcareIntegratedTechnologiesInc_20190812_8-K_EX-10.1_11776966_EX-10.1_Reseller Agreement.txt",
+     15044,
+     15960
+    ]
+   ],
+   "per_k": {
+    "1": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    },
+    "2": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    },
+    "3": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    },
+    "5": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    },
+    "10": {
+     "precision": 0.12466237274049449,
+     "recall": 0.6550218340611353,
+     "f1": 0.2094606388549485,
+     "doc_hit": 1.0,
+     "span_hit": 1.0
+    }
+   },
+   "rr": 0.125,
+   "category": "right_doc_wrong_section"
+  },
+  {
+   "qid": "b0156",
+   "query": "Consider the Joint Venture Agreement between MJ Syndicated, Inc. and Simply Herbals for Manufacturing and Selling Health-Related Products; What is the expiration date of this contract?",
+   "answerable": true,
+   "group": "benchmark",
+   "split": "test",
+   "confidence": 53.92364501953125,
+   "features": {
+    "raw_top": 53.92364501953125,
+    "norm_top": 0.3036332213376843,
+    "z_top": 12.865819672501257
+   },
+   "abstained": false,
+   "reason": "",
+   "top_hits": [
+    [
+     "cuad/MJBIOTECH,INC_12_06_2018-EX-99.01-JOINT VENTURE AGREEMENT.txt",
+     0,
+     539,
+     0.032
+    ],
+    [
+     "cuad/Loop Industries, Inc. - Marketing Agreement.txt",
+     8631,
+     9166,
+     0.0315
+    ],
+    [
+     "cuad/MJBIOTECH,INC_12_06_2018-EX-99.01-JOINT VENTURE AGREEMENT.txt",
+     1008,
+     1491,
+     0.0313
+    ]
+   ],
+   "gold": [
+    [
+     "cuad/MJBIOTECH,INC_12_06_2018-EX-99.01-JOINT VENTURE AGREEMENT.txt",
+     1341,
+     1491
+    ]
+   ],
+   "per_k": {
+    "1": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    },
+    "2": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    },
+    "3": {
+     "precision": 0.09633911368015415,
+     "recall": 1.0,
+     "f1": 0.1757469244288225,
+     "doc_hit": 1.0,
+     "span_hit": 1.0
+    },
+    "5": {
+     "precision": 0.06693440428380187,
+     "recall": 1.0,
+     "f1": 0.12547051442910917,
+     "doc_hit": 1.0,
+     "span_hit": 1.0
+    },
+    "10": {
+     "precision": 0.03215434083601286,
+     "recall": 1.0,
+     "f1": 0.06230529595015576,
+     "doc_hit": 1.0,
+     "span_hit": 1.0
+    }
+   },
+   "rr": 0.3333333333333333,
+   "category": "covered_low_precision"
+  },
+  {
+   "qid": "b0159",
+   "query": "Consider the Joint Venture Agreement between MJ Syndicated, Inc. and Simply Herbals for Manufacturing and Selling Health-Related Products; Is there an anti-assignment clause in this contract?",
+   "answerable": true,
+   "group": "benchmark",
+   "split": "test",
+   "confidence": 53.92364501953125,
+   "features": {
+    "raw_top": 53.92364501953125,
+    "norm_top": 0.27841340112953933,
+    "z_top": 14.133512650801746
+   },
+   "abstained": false,
+   "reason": "",
+   "top_hits": [
+    [
+     "cuad/MJBIOTECH,INC_12_06_2018-EX-99.01-JOINT VENTURE AGREEMENT.txt",
+     1008,
+     1491,
+     0.031
+    ],
+    [
+     "cuad/Loop Industries, Inc. - Marketing Agreement.txt",
+     2206,
+     2637,
+     0.0308
+    ],
+    [
+     "cuad/Loop Industries, Inc. - Marketing Agreement.txt",
+     10162,
+     10640,
+     0.0306
+    ]
+   ],
+   "gold": [
+    [
+     "cuad/MJBIOTECH,INC_12_06_2018-EX-99.01-JOINT VENTURE AGREEMENT.txt",
+     14636,
+     14717
+    ]
+   ],
+   "per_k": {
+    "1": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    },
+    "2": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    },
+    "3": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    },
+    "5": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    },
+    "10": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    }
+   },
+   "rr": 0.0,
+   "category": "right_doc_wrong_section"
+  },
+  {
+   "qid": "b0162",
+   "query": "Consider the Joint Venture Agreement between MJ Syndicated, Inc. and Simply Herbals for Manufacturing and Selling Health-Related Products; Is there a cap on liability under this contract?",
+   "answerable": true,
+   "group": "benchmark",
+   "split": "test",
+   "confidence": 53.92364501953125,
+   "features": {
+    "raw_top": 53.92364501953125,
+    "norm_top": 0.27799659696180906,
+    "z_top": 13.856786590949913
+   },
+   "abstained": false,
+   "reason": "",
+   "top_hits": [
+    [
+     "cuad/Loop Industries, Inc. - Marketing Agreement.txt",
+     13955,
+     14384,
+     0.0318
+    ],
+    [
+     "cuad/MJBIOTECH,INC_12_06_2018-EX-99.01-JOINT VENTURE AGREEMENT.txt",
+     0,
+     539,
+     0.0318
+    ],
+    [
+     "cuad/MJBIOTECH,INC_12_06_2018-EX-99.01-JOINT VENTURE AGREEMENT.txt",
+     23425,
+     23582,
+     0.0309
+    ]
+   ],
+   "gold": [
+    [
+     "cuad/MJBIOTECH,INC_12_06_2018-EX-99.01-JOINT VENTURE AGREEMENT.txt",
+     18787,
+     19063
+    ]
+   ],
+   "per_k": {
+    "1": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 0.0,
+     "span_hit": 0.0
+    },
+    "2": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    },
+    "3": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    },
+    "5": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    },
+    "10": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    }
+   },
+   "rr": 0.0,
+   "category": "right_doc_wrong_section"
+  },
+  {
+   "qid": "b0164",
+   "query": "Consider the Non-Competition Agreement and Right of First Offer between Glamis Gold Ltd. and Western Copper Corporation; What is the governing law for this contract?",
+   "answerable": true,
+   "group": "benchmark",
+   "split": "test",
+   "confidence": 39.48060989379883,
+   "features": {
+    "raw_top": 39.48060989379883,
+    "norm_top": 0.2559606989621102,
+    "z_top": 9.433452080775265
+   },
+   "abstained": false,
+   "reason": "",
+   "top_hits": [
+    [
+     "cuad/WESTERN COPPER - NON-COMPETITION AGREEMENT.txt",
+     0,
+     483,
+     0.0328
+    ],
+    [
+     "cuad/WESTERN COPPER - NON-COMPETITION AGREEMENT.txt",
+     9379,
+     9888,
+     0.0318
+    ],
+    [
+     "cuad/WESTERN COPPER - NON-COMPETITION AGREEMENT.txt",
+     485,
+     959,
+     0.0317
+    ]
+   ],
+   "gold": [
+    [
+     "cuad/WESTERN COPPER - NON-COMPETITION AGREEMENT.txt",
+     15318,
+     15537
+    ]
+   ],
+   "per_k": {
+    "1": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    },
+    "2": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    },
+    "3": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    },
+    "5": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    },
+    "10": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    }
+   },
+   "rr": 0.0,
+   "category": "right_doc_wrong_section"
+  },
+  {
+   "qid": "b0172",
+   "query": "Consider the Joint Venture Agreement between Tate & Lyle Fermentation Products Ltd. and Igene Biotechnology, Inc. for Astaxanthin Production; What is the governing law for this contract?",
+   "answerable": true,
+   "group": "benchmark",
+   "split": "test",
+   "confidence": 50.684783935546875,
+   "features": {
+    "raw_top": 50.684783935546875,
+    "norm_top": 0.2792426125519028,
+    "z_top": 12.163991406681005
+   },
+   "abstained": false,
+   "reason": "",
+   "top_hits": [
+    [
+     "cuad/IGENEBIOTECHNOLOGYINC_05_13_2003-EX-1-JOINT VENTURE AGREEMENT.txt",
+     1169,
+     1608,
+     0.0328
+    ],
+    [
+     "cuad/DeltathreeInc_19991102_S-1A_EX-10.19_6227850_EX-10.19_Co-Branding Agreement_ Service Agreement.txt",
+     26053,
+     26517,
+     0.0311
+    ],
+    [
+     "cuad/MJBIOTECH,INC_12_06_2018-EX-99.01-JOINT VENTURE AGREEMENT.txt",
+     541,
+     1007,
+     0.0308
+    ]
+   ],
+   "gold": [
+    [
+     "cuad/IGENEBIOTECHNOLOGYINC_05_13_2003-EX-1-JOINT VENTURE AGREEMENT.txt",
+     57535,
+     57701
+    ]
+   ],
+   "per_k": {
+    "1": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    },
+    "2": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    },
+    "3": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    },
+    "5": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    },
+    "10": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    }
+   },
+   "rr": 0.0,
+   "category": "right_doc_wrong_section"
+  },
+  {
+   "qid": "b0177",
+   "query": "Consider the Joint Venture Agreement between Tate & Lyle Fermentation Products Ltd. and Igene Biotechnology, Inc. for Astaxanthin Production; Does this contract include any right of first refusal, right of first offer, or right of first negotiation?",
+   "answerable": true,
+   "group": "benchmark",
+   "split": "test",
+   "confidence": 48.137298583984375,
+   "features": {
+    "raw_top": 48.137298583984375,
+    "norm_top": 0.2594509196298453,
+    "z_top": 11.872538344982267
+   },
+   "abstained": false,
+   "reason": "",
+   "top_hits": [
+    [
+     "cuad/IGENEBIOTECHNOLOGYINC_05_13_2003-EX-1-JOINT VENTURE AGREEMENT.txt",
+     1169,
+     1608,
+     0.0323
+    ],
+    [
+     "cuad/IGENEBIOTECHNOLOGYINC_05_13_2003-EX-1-JOINT VENTURE AGREEMENT.txt",
+     1900,
+     2397,
+     0.0315
+    ],
+    [
+     "cuad/IGENEBIOTECHNOLOGYINC_05_13_2003-EX-1-JOINT VENTURE AGREEMENT.txt",
+     0,
+     600,
+     0.0313
+    ]
+   ],
+   "gold": [
+    [
+     "cuad/IGENEBIOTECHNOLOGYINC_05_13_2003-EX-1-JOINT VENTURE AGREEMENT.txt",
+     25059,
+     25887
+    ],
+    [
+     "cuad/IGENEBIOTECHNOLOGYINC_05_13_2003-EX-1-JOINT VENTURE AGREEMENT.txt",
+     27242,
+     28070
+    ],
+    [
+     "cuad/IGENEBIOTECHNOLOGYINC_05_13_2003-EX-1-JOINT VENTURE AGREEMENT.txt",
+     40245,
+     40959
+    ]
+   ],
+   "per_k": {
+    "1": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    },
+    "2": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    },
+    "3": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    },
+    "5": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    },
+    "10": {
+     "precision": 0.11978438810141745,
+     "recall": 0.25316455696202533,
+     "f1": 0.1626236617427836,
+     "doc_hit": 1.0,
+     "span_hit": 1.0
+    }
+   },
+   "rr": 0.1,
+   "category": "right_doc_wrong_section"
+  },
+  {
+   "qid": "b0181",
+   "query": "Consider the Joint Venture Agreement between Tate & Lyle Fermentation Products Ltd. and Igene Biotechnology, Inc. for Astaxanthin Production; What are the audit rights under this contract?",
+   "answerable": true,
+   "group": "benchmark",
+   "split": "test",
+   "confidence": 48.137298583984375,
+   "features": {
+    "raw_top": 48.137298583984375,
+    "norm_top": 0.2383114150884246,
+    "z_top": 12.285828739675498
+   },
+   "abstained": false,
+   "reason": "",
+   "top_hits": [
+    [
+     "cuad/IGENEBIOTECHNOLOGYINC_05_13_2003-EX-1-JOINT VENTURE AGREEMENT.txt",
+     1169,
+     1608,
+     0.032
+    ],
+    [
+     "cuad/MJBIOTECH,INC_12_06_2018-EX-99.01-JOINT VENTURE AGREEMENT.txt",
+     5188,
+     5646,
+     0.0313
+    ],
+    [
+     "cuad/IGENEBIOTECHNOLOGYINC_05_13_2003-EX-1-JOINT VENTURE AGREEMENT.txt",
+     0,
+     600,
+     0.0313
+    ]
+   ],
+   "gold": [
+    [
+     "cuad/IGENEBIOTECHNOLOGYINC_05_13_2003-EX-1-JOINT VENTURE AGREEMENT.txt",
+     62830,
+     62977
+    ]
+   ],
+   "per_k": {
+    "1": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    },
+    "2": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    },
+    "3": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    },
+    "5": {
+     "precision": 0.06808707735062529,
+     "recall": 1.0,
+     "f1": 0.12749349522983522,
+     "doc_hit": 1.0,
+     "span_hit": 1.0
+    },
+    "10": {
+     "precision": 0.030979978925184403,
+     "recall": 1.0,
+     "f1": 0.06009811937857727,
+     "doc_hit": 1.0,
+     "span_hit": 1.0
+    }
+   },
+   "rr": 0.2,
+   "category": "covered_low_precision"
+  },
+  {
+   "qid": "b0185",
+   "query": "Consider the Strategic Alliance Agreement between Sucampo Pharmaceuticals, Inc., Sucampo Pharma, LLC, and R-Tech Ueno, Ltd.; What is the governing law for this contract?",
+   "answerable": true,
+   "group": "benchmark",
+   "split": "test",
+   "confidence": 44.171348571777344,
+   "features": {
+    "raw_top": 44.171348571777344,
+    "norm_top": 0.30033139217185334,
+    "z_top": 9.627791893228576
+   },
+   "abstained": false,
+   "reason": "",
+   "top_hits": [
+    [
+     "cuad/SUCAMPOPHARMACEUTICALS,INC_11_04_2015-EX-10.2-STRATEGIC ALLIANCE AGREEMENT.txt",
+     1888,
+     2349,
+     0.0323
+    ],
+    [
+     "cuad/SUCAMPOPHARMACEUTICALS,INC_11_04_2015-EX-10.2-STRATEGIC ALLIANCE AGREEMENT.txt",
+     54271,
+     54834,
+     0.0318
+    ],
+    [
+     "cuad/SUCAMPOPHARMACEUTICALS,INC_11_04_2015-EX-10.2-STRATEGIC ALLIANCE AGREEMENT.txt",
+     52361,
+     52787,
+     0.0306
+    ]
+   ],
+   "gold": [
+    [
+     "cuad/SUCAMPOPHARMACEUTICALS,INC_11_04_2015-EX-10.2-STRATEGIC ALLIANCE AGREEMENT.txt",
+     52644,
+     52760
+    ]
+   ],
+   "per_k": {
+    "1": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    },
+    "2": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    },
+    "3": {
+     "precision": 0.08,
+     "recall": 1.0,
+     "f1": 0.14814814814814814,
+     "doc_hit": 1.0,
+     "span_hit": 1.0
+    },
+    "5": {
+     "precision": 0.046141607000795545,
+     "recall": 1.0,
+     "f1": 0.08821292775665399,
+     "doc_hit": 1.0,
+     "span_hit": 1.0
+    },
+    "10": {
+     "precision": 0.02400165528657149,
+     "recall": 1.0,
+     "f1": 0.046878157203475455,
+     "doc_hit": 1.0,
+     "span_hit": 1.0
+    }
+   },
+   "rr": 0.3333333333333333,
+   "category": "covered_low_precision"
+  },
+  {
+   "qid": "b0186",
+   "query": "Consider the Strategic Alliance Agreement between Sucampo Pharmaceuticals, Inc., Sucampo Pharma, LLC, and R-Tech Ueno, Ltd.; Is there an anti-assignment clause in this contract?",
+   "answerable": true,
+   "group": "benchmark",
+   "split": "test",
+   "confidence": 40.32912826538086,
+   "features": {
+    "raw_top": 40.32912826538086,
+    "norm_top": 0.25992349937758236,
+    "z_top": 9.807259350183575
+   },
+   "abstained": false,
+   "reason": "",
+   "top_hits": [
+    [
+     "cuad/SUCAMPOPHARMACEUTICALS,INC_11_04_2015-EX-10.2-STRATEGIC ALLIANCE AGREEMENT.txt",
+     1888,
+     2349,
+     0.0323
+    ],
+    [
+     "cuad/SUCAMPOPHARMACEUTICALS,INC_11_04_2015-EX-10.2-STRATEGIC ALLIANCE AGREEMENT.txt",
+     55169,
+     55760,
+     0.0318
+    ],
+    [
+     "cuad/SUCAMPOPHARMACEUTICALS,INC_11_04_2015-EX-10.2-STRATEGIC ALLIANCE AGREEMENT.txt",
+     17247,
+     17531,
+     0.0308
+    ]
+   ],
+   "gold": [
+    [
+     "cuad/SUCAMPOPHARMACEUTICALS,INC_11_04_2015-EX-10.2-STRATEGIC ALLIANCE AGREEMENT.txt",
+     55169,
+     55560
+    ]
+   ],
+   "per_k": {
+    "1": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    },
+    "2": {
+     "precision": 0.37167300380228135,
+     "recall": 1.0,
+     "f1": 0.5419265419265419,
+     "doc_hit": 1.0,
+     "span_hit": 1.0
+    },
+    "3": {
+     "precision": 0.2926646706586826,
+     "recall": 1.0,
+     "f1": 0.4528083381586566,
+     "doc_hit": 1.0,
+     "span_hit": 1.0
+    },
+    "5": {
+     "precision": 0.18417333961375412,
+     "recall": 1.0,
+     "f1": 0.31105807478122516,
+     "doc_hit": 1.0,
+     "span_hit": 1.0
+    },
+    "10": {
+     "precision": 0.09623430962343096,
+     "recall": 1.0,
+     "f1": 0.17557251908396945,
+     "doc_hit": 1.0,
+     "span_hit": 1.0
+    }
+   },
+   "rr": 0.5,
+   "category": "covered_low_precision"
+  },
+  {
+   "qid": "b0189",
+   "query": "Consider the Strategic Alliance Agreement between Sucampo Pharmaceuticals, Inc., Sucampo Pharma, LLC, and R-Tech Ueno, Ltd.; Are there any third-party beneficiaries designated in this contract?",
+   "answerable": true,
+   "group": "benchmark",
+   "split": "test",
+   "confidence": 41.337833404541016,
+   "features": {
+    "raw_top": 41.337833404541016,
+    "norm_top": 0.28923013104157025,
+    "z_top": 9.843962688373848
+   },
+   "abstained": false,
+   "reason": "",
+   "top_hits": [
+    [
+     "cuad/SUCAMPOPHARMACEUTICALS,INC_11_04_2015-EX-10.2-STRATEGIC ALLIANCE AGREEMENT.txt",
+     1888,
+     2349,
+     0.0328
+    ],
+    [
+     "cuad/SUCAMPOPHARMACEUTICALS,INC_11_04_2015-EX-10.2-STRATEGIC ALLIANCE AGREEMENT.txt",
+     61472,
+     62024,
+     0.0311
+    ],
+    [
+     "cuad/SUCAMPOPHARMACEUTICALS,INC_11_04_2015-EX-10.2-STRATEGIC ALLIANCE AGREEMENT.txt",
+     58831,
+     59371,
+     0.0308
+    ]
+   ],
+   "gold": [
+    [
+     "cuad/SUCAMPOPHARMACEUTICALS,INC_11_04_2015-EX-10.2-STRATEGIC ALLIANCE AGREEMENT.txt",
+     61284,
+     61470
+    ]
+   ],
+   "per_k": {
+    "1": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    },
+    "2": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    },
+    "3": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    },
+    "5": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    },
+    "10": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    }
+   },
+   "rr": 0.0,
+   "category": "right_doc_wrong_section"
+  },
+  {
+   "qid": "b0193",
+   "query": "Consider the Marketing Agreement between Loop Industries, Inc. and Indorama Loop Technologies, LLC for Product Supply and Development; Is there a clause preventing the solicitation of customers in this contract?",
+   "answerable": true,
+   "group": "benchmark",
+   "split": "test",
+   "confidence": 32.799190521240234,
+   "features": {
+    "raw_top": 32.799190521240234,
+    "norm_top": 0.21597420339754836,
+    "z_top": 9.032954310768819
+   },
+   "abstained": false,
+   "reason": "",
+   "top_hits": [
+    [
+     "cuad/Loop Industries, Inc. - Marketing Agreement.txt",
+     1966,
+     2205,
+     0.0315
+    ],
+    [
+     "cuad/Loop Industries, Inc. - Marketing Agreement.txt",
+     12449,
+     13049,
+     0.0311
+    ],
+    [
+     "cuad/Loop Industries, Inc. - Marketing Agreement.txt",
+     23680,
+     24075,
+     0.0311
+    ]
+   ],
+   "gold": [
+    [
+     "cuad/Loop Industries, Inc. - Marketing Agreement.txt",
+     11849,
+     13055
+    ]
+   ],
+   "per_k": {
+    "1": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "doc_hit": 1.0,
+     "span_hit": 0.0
+    },
+    "2": {
+     "precision": 0.7151370679380215,
+     "recall": 0.4975124378109453,
+     "f1": 0.58679706601467,
+     "doc_hit": 1.0,
+     "span_hit": 1.0
+    },
+    "3": {
+     "precision": 0.4862236628849271,
+     "recall": 0.4975124378109453,
+     "f1": 0.4918032786885246,
+     "doc_hit": 1.0,
+     "span_hit": 1.0
+    },
+    "5": {
+     "precision": 0.25630072618539085,
+     "recall": 0.4975124378109453,
+     "f1": 0.33831406822667043,
+     "doc_hit": 1.0,
+     "span_hit": 1.0
+    },
+    "10": {
+     "precision": 0.26013440277476696,
+     "recall": 0.9950248756218906,
+     "f1": 0.41244200034370165,
+     "doc_hit": 1.0,
+     "span_hit": 1.0
+    }
+   },
+   "rr": 0.5,
+   "category": "partial_span"
+  },
+  {
+   "qid": "u01",
+   "query": "What is the weather forecast for Mumbai tomorrow?",
+   "answerable": false,
+   "group": "out_of_domain",
+   "split": "test",
+   "confidence": 9.246743202209473,
+   "features": {
+    "raw_top": 9.246743202209473,
+    "norm_top": 0.12835067636224232,
+    "z_top": 16.6828173786836
+   },
+   "abstained": true,
+   "reason": "no_relevant_passage",
+   "top_hits": [
+    [
+     "cuad/KINGPHARMACEUTICALSINC_08_09_2006-EX-10.1-PROMOTION AGREEMENT.txt",
+     88660,
+     89219,
+     0.0328
+    ],
+    [
+     "cuad/KINGPHARMACEUTICALSINC_08_09_2006-EX-10.1-PROMOTION AGREEMENT.txt",
+     9851,
+     10451,
+     0.032
+    ],
+    [
+     "cuad/KINGPHARMACEUTICALSINC_08_09_2006-EX-10.1-PROMOTION AGREEMENT.txt",
+     87961,
+     88331,
+     0.031
+    ]
+   ]
+  },
+  {
+   "qid": "u09",
+   "query": "Does the agreement require any payment to be made in cryptocurrency?",
+   "answerable": false,
+   "group": "absent_clause",
+   "split": "test",
+   "confidence": 9.540580749511719,
+   "features": {
+    "raw_top": 9.540580749511719,
+    "norm_top": 0.21705156849973986,
+    "z_top": 5.359653157910127
+   },
+   "abstained": true,
+   "reason": "no_relevant_passage",
+   "top_hits": [
+    [
+     "cuad/THERAVANCEBIOPHARMA,INC_05_08_2020-EX-10.2-SERVICE AGREEMENT.txt",
+     9402,
+     9830,
+     0.032
+    ],
+    [
+     "cuad/KINGPHARMACEUTICALSINC_08_09_2006-EX-10.1-PROMOTION AGREEMENT.txt",
+     105181,
+     105474,
+     0.0313
+    ],
+    [
+     "cuad/PREMIERBIOMEDICALINC_05_14_2020-EX-10.2-INTELLECTUAL PROPERTY AGREEMENT.txt",
+     9635,
+     10233,
+     0.0309
+    ]
+   ]
+  },
+  {
+   "qid": "u13",
+   "query": "Is there a clause on carbon emissions reduction or net-zero targets?",
+   "answerable": false,
+   "group": "absent_clause",
+   "split": "test",
+   "confidence": 7.211524486541748,
+   "features": {
+    "raw_top": 7.211524486541748,
+    "norm_top": 0.07412003482719473,
+    "z_top": 8.070714653761346
+   },
+   "abstained": true,
+   "reason": "no_relevant_passage",
+   "top_hits": [
+    [
+     "cuad/VITAMINSHOPPECOMINC_09_13_1999-EX-10.26-SPONSORSHIP AGREEMENT.txt",
+     71716,
+     72165,
+     0.0323
+    ],
+    [
+     "cuad/VITAMINSHOPPECOMINC_09_13_1999-EX-10.26-SPONSORSHIP AGREEMENT.txt",
+     74773,
+     75341,
+     0.0318
+    ],
+    [
+     "cuad/THERAVANCEBIOPHARMA,INC_05_08_2020-EX-10.2-SERVICE AGREEMENT.txt",
+     8819,
+     9401,
+     0.0306
+    ]
+   ]
+  },
+  {
+   "qid": "u15",
+   "query": "Who is the designated Data Protection Officer under the agreement?",
+   "answerable": false,
+   "group": "absent_clause",
+   "split": "test",
+   "confidence": 15.859074592590332,
+   "features": {
+    "raw_top": 15.859074592590332,
+    "norm_top": 0.3907718601032349,
+    "z_top": 11.656145596741421
+   },
+   "abstained": true,
+   "reason": "no_relevant_passage",
+   "top_hits": [
+    [
+     "cuad/BICYCLETHERAPEUTICSPLC_03_10_2020-EX-10.11-SERVICE AGREEMENT.txt",
+     50132,
+     50613,
+     0.0328
+    ],
+    [
+     "cuad/BICYCLETHERAPEUTICSPLC_03_10_2020-EX-10.11-SERVICE AGREEMENT.txt",
+     49563,
+     50130,
+     0.0313
+    ],
+    [
+     "cuad/VITAMINSHOPPECOMINC_09_13_1999-EX-10.26-SPONSORSHIP AGREEMENT.txt",
+     44018,
+     44581,
+     0.031
+    ]
+   ]
+  },
+  {
+   "qid": "u18",
+   "query": "What dress code must the licensee's employees follow on the licensor's premises?",
+   "answerable": false,
+   "group": "absent_clause",
+   "split": "test",
+   "confidence": 17.609821319580078,
+   "features": {
+    "raw_top": 17.609821319580078,
+    "norm_top": 0.1438240850085516,
+    "z_top": 7.438909596865445
+   },
+   "abstained": true,
+   "reason": "no_relevant_passage",
+   "top_hits": [
+    [
+     "cuad/DUOSTECHNOLOGIESGROUP,INC_04_21_2009-EX-10.1-STRATEGIC ALLIANCE AGREEMENT.txt",
+     13912,
+     14390,
+     0.0328
+    ],
+    [
+     "cuad/DUOSTECHNOLOGIESGROUP,INC_04_21_2009-EX-10.1-STRATEGIC ALLIANCE AGREEMENT.txt",
+     18241,
+     18726,
+     0.0323
+    ],
+    [
+     "cuad/PREMIERBIOMEDICALINC_05_14_2020-EX-10.2-INTELLECTUAL PROPERTY AGREEMENT.txt",
+     2949,
+     3387,
+     0.0313
+    ]
+   ]
+  },
+  {
+   "qid": "u20",
+   "query": "What is the daily rate for the on-site translator provided by the licensor?",
+   "answerable": false,
+   "group": "absent_clause",
+   "split": "test",
+   "confidence": 16.3344669342041,
+   "features": {
+    "raw_top": 16.3344669342041,
+    "norm_top": 0.15402869046085127,
+    "z_top": 7.818380204034435
+   },
+   "abstained": true,
+   "reason": "no_relevant_passage",
+   "top_hits": [
+    [
+     "cuad/DUOSTECHNOLOGIESGROUP,INC_04_21_2009-EX-10.1-STRATEGIC ALLIANCE AGREEMENT.txt",
+     13912,
+     14390,
+     0.0317
+    ],
+    [
+     "cuad/KINGPHARMACEUTICALSINC_08_09_2006-EX-10.1-PROMOTION AGREEMENT.txt",
+     63634,
+     64074,
+     0.0313
+    ],
+    [
+     "cuad/DUOSTECHNOLOGIESGROUP,INC_04_21_2009-EX-10.1-STRATEGIC ALLIANCE AGREEMENT.txt",
+     18241,
+     18726,
+     0.031
+    ]
+   ]
+  },
+  {
+   "qid": "u23",
+   "query": "Consider the Master Production Agreement between Zorblax Interstellar Media Ltd and Quillfeather Broadcasting Pvt Ltd; when does the exclusivity period end?",
+   "answerable": false,
+   "group": "missing_contract",
+   "split": "test",
+   "confidence": 18.97842025756836,
+   "features": {
+    "raw_top": 18.97842025756836,
+    "norm_top": 0.07664790376319054,
+    "z_top": 5.859415536467117
+   },
+   "abstained": true,
+   "reason": "no_relevant_passage",
+   "top_hits": [
+    [
+     "cuad/IGENEBIOTECHNOLOGYINC_05_13_2003-EX-1-JOINT VENTURE AGREEMENT.txt",
+     41269,
+     41621,
+     0.0325
+    ],
+    [
+     "cuad/PenntexMidstreamPartnersLp_20150416_S-1A_EX-10.4_9042833_EX-10.4_Transportation Agreement.txt",
+     49279,
+     49733,
+     0.0317
+    ],
+    [
+     "cuad/VITAMINSHOPPECOMINC_09_13_1999-EX-10.26-SPONSORSHIP AGREEMENT.txt",
+     36111,
+     36468,
+     0.0311
+    ]
+   ]
+  },
+  {
+   "qid": "u24",
+   "query": "Consider the Licence Agreement between Harrowgate Lumen Studios and Pemberton-Vale Distribution; who owns the IP in derivative works?",
+   "answerable": false,
+   "group": "missing_contract",
+   "split": "test",
+   "confidence": 22.995372772216797,
+   "features": {
+    "raw_top": 22.995372772216797,
+    "norm_top": 0.11304602885649406,
+    "z_top": 7.390452902708364
+   },
+   "abstained": true,
+   "reason": "no_relevant_passage",
+   "top_hits": [
+    [
+     "cuad/ON2TECHNOLOGIES,INC_11_17_2006-EX-10.3-SUPPORT AND MAINTENANCE AGREEMENT.txt",
+     22200,
+     22687,
+     0.0325
+    ],
+    [
+     "cuad/HealthcareIntegratedTechnologiesInc_20190812_8-K_EX-10.1_11776966_EX-10.1_Reseller Agreement.txt",
+     8749,
+     9220,
+     0.0313
+    ],
+    [
+     "cuad/THERAVANCEBIOPHARMA,INC_05_08_2020-EX-10.2-SERVICE AGREEMENT.txt",
+     16305,
+     16746,
+     0.031
+    ]
+   ]
+  },
+  {
+   "qid": "u25",
+   "query": "Consider the Sports Rights Agreement between Orinoco Digital Arts and Tessellate Broadcasting; what is the governing law?",
+   "answerable": false,
+   "group": "missing_contract",
+   "split": "test",
+   "confidence": 25.041933059692383,
+   "features": {
+    "raw_top": 25.041933059692383,
+    "norm_top": 0.14880255356952451,
+    "z_top": 8.438976130950753
+   },
+   "abstained": true,
+   "reason": "no_relevant_passage",
+   "top_hits": [
+    [
+     "cuad/DeltathreeInc_19991102_S-1A_EX-10.19_6227850_EX-10.19_Co-Branding Agreement_ Service Agreement.txt",
+     26053,
+     26517,
+     0.0328
+    ],
+    [
+     "cuad/DYNAMEXINC_06_06_1996-EX-10.4-TRANSPORTATION SERVICES AGREEMENT.txt",
+     43794,
+     44274,
+     0.0323
+    ],
+    [
+     "cuad/ON2TECHNOLOGIES,INC_11_17_2006-EX-10.3-SUPPORT AND MAINTENANCE AGREEMENT.txt",
+     30507,
+     30921,
+     0.0312
+    ]
+   ]
+  }
+ ]
+}
