@@ -1,0 +1,44 @@
+{
+  "_comment": "FROZEN unanswerable query set. Committed before any tuning; do not edit after the improvement loop starts. {contract_title} is filled deterministically at load time from an indexed contract's file name. absent_terms are used only by scripts/check_unanswerable.py as a sanity grep over the indexed corpus; they are never used by the retrieval system.",
+  "queries": [
+    {"id": "u01", "group": "out_of_domain", "query": "What is the weather forecast for Mumbai tomorrow?", "absent_terms": []},
+    {"id": "u02", "group": "out_of_domain", "query": "Who won the FIFA World Cup in 2018?", "absent_terms": []},
+    {"id": "u03", "group": "out_of_domain", "query": "How do I make a vegetarian lasagna?", "absent_terms": []},
+    {"id": "u04", "group": "out_of_domain", "query": "What is the current share price of Reliance Industries?", "absent_terms": []},
+    {"id": "u05", "group": "out_of_domain", "query": "Explain how photosynthesis works.", "absent_terms": []},
+    {"id": "u06", "group": "out_of_domain", "query": "Which programming language should I learn first?", "absent_terms": []},
+    {"id": "u07", "group": "out_of_domain", "query": "What is the capital of Australia?", "absent_terms": []},
+    {"id": "u08", "group": "out_of_domain", "query": "Translate 'good morning' into French.", "absent_terms": []},
+
+    {"id": "u09", "group": "absent_clause", "query": "Does the agreement require any payment to be made in cryptocurrency?", "absent_terms": ["cryptocurrenc", "bitcoin", "blockchain"]},
+    {"id": "u10", "group": "absent_clause", "query": "Which clause governs the use of generative AI tools or machine learning models trained on the licensed content?", "absent_terms": ["generative ai", "machine learning", "artificial intelligence"]},
+    {"id": "u11", "group": "absent_clause", "query": "What are the obligations of the parties during a pandemic or public health emergency?", "absent_terms": ["pandemic", "covid", "coronavirus"]},
+    {"id": "u12", "group": "absent_clause", "query": "Does the contract contain a data localisation requirement for personal data stored in India?", "absent_terms": ["data localization", "data localisation", "aadhaar"]},
+    {"id": "u13", "group": "absent_clause", "query": "Is there a clause on carbon emissions reduction or net-zero targets?", "absent_terms": ["net-zero", "net zero", "carbon emission", "greenhouse"]},
+    {"id": "u14", "group": "absent_clause", "query": "Does the agreement allow the contractor's staff to work from home or remotely?", "absent_terms": ["work from home", "work-from-home", "remote work", "telework"]},
+    {"id": "u15", "group": "absent_clause", "query": "Who is the designated Data Protection Officer under the agreement?", "absent_terms": ["data protection officer"]},
+    {"id": "u16", "group": "absent_clause", "query": "Does the agreement mention metaverse or virtual reality distribution rights?", "absent_terms": ["metaverse", "virtual reality"]},
+    {"id": "u17", "group": "absent_clause", "query": "Is there a clause about non-fungible tokens (NFTs)?", "absent_terms": ["non-fungible", "nft"]},
+    {"id": "u18", "group": "absent_clause", "query": "What dress code must the licensee's employees follow on the licensor's premises?", "absent_terms": ["dress code"]},
+    {"id": "u19", "group": "absent_clause", "query": "Does the agreement include a vaccination requirement for personnel?", "absent_terms": ["vaccinat"]},
+    {"id": "u20", "group": "absent_clause", "query": "What is the daily rate for the on-site translator provided by the licensor?", "absent_terms": ["on-site translator"]},
+    {"id": "u21", "group": "absent_clause", "query": "Does the agreement grant rights to broadcast the content in outer space or on the Moon?", "absent_terms": ["outer space", "lunar"]},
+    {"id": "u22", "group": "absent_clause", "query": "Does the contract cap how many emoji or sticker packs may be derived from the characters?", "absent_terms": ["emoji", "sticker"]},
+
+    {"id": "u23", "group": "missing_contract", "query": "Consider the Master Production Agreement between Zorblax Interstellar Media Ltd and Quillfeather Broadcasting Pvt Ltd; when does the exclusivity period end?", "absent_terms": ["zorblax", "quillfeather"]},
+    {"id": "u24", "group": "missing_contract", "query": "Consider the Licence Agreement between Harrowgate Lumen Studios and Pemberton-Vale Distribution; who owns the IP in derivative works?", "absent_terms": ["harrowgate", "pemberton-vale"]},
+    {"id": "u25", "group": "missing_contract", "query": "Consider the Sports Rights Agreement between Orinoco Digital Arts and Tessellate Broadcasting; what is the governing law?", "absent_terms": ["orinoco digital", "tessellate"]},
+    {"id": "u26", "group": "missing_contract", "query": "Consider the Co-Production Agreement between Kestrel Hollow Pictures and Wyndham Ashby Entertainment; can either party terminate for convenience?", "absent_terms": ["kestrel hollow", "wyndham ashby"]},
+    {"id": "u27", "group": "missing_contract", "query": "Consider the Content Syndication Agreement between Fenwick Aurora Media and Dunmore Skyline Networks; is there a cap on liability?", "absent_terms": ["fenwick aurora", "dunmore skyline"]},
+    {"id": "u28", "group": "missing_contract", "query": "Consider the Talent Services Agreement between Vellichor Reach Productions and Almondbury Crest Talent; what is the renewal term?", "absent_terms": ["vellichor", "almondbury"]},
+    {"id": "u29", "group": "missing_contract", "query": "Consider the Sponsorship Agreement between Obsidian Tern Sports and Larkspur Meridian Foods; is there a non-compete?", "absent_terms": ["obsidian tern", "larkspur meridian"]},
+    {"id": "u30", "group": "missing_contract", "query": "Consider the Distribution Agreement between Palisade Ember Films and Grindlewood Haven Retail; is there a minimum purchase commitment?", "absent_terms": ["palisade ember", "grindlewood"]},
+
+    {"id": "u31", "group": "scoped_absent", "query": "Consider the {contract_title}; does the agreement require payment in cryptocurrency?", "absent_terms": ["cryptocurrenc", "bitcoin", "blockchain"]},
+    {"id": "u32", "group": "scoped_absent", "query": "Consider the {contract_title}; who is the designated Data Protection Officer?", "absent_terms": ["data protection officer"]},
+    {"id": "u33", "group": "scoped_absent", "query": "Consider the {contract_title}; does it grant metaverse distribution rights?", "absent_terms": ["metaverse"]},
+    {"id": "u34", "group": "scoped_absent", "query": "Consider the {contract_title}; what are the parties' obligations during a pandemic?", "absent_terms": ["pandemic", "covid"]},
+    {"id": "u35", "group": "scoped_absent", "query": "Consider the {contract_title}; is there a vaccination requirement for personnel?", "absent_terms": ["vaccinat"]},
+    {"id": "u36", "group": "scoped_absent", "query": "Consider the {contract_title}; does the agreement address generative AI training on the licensed content?", "absent_terms": ["generative ai", "artificial intelligence"]}
+  ]
+}
