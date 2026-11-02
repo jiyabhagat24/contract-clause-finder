@@ -1,0 +1,33 @@
+# Baseline: the simplest reasonable pipeline.
+# Fixed 500-char windows, plain BM25 on the raw query, top-5, one absolute-score abstention threshold fitted on train.
+name: baseline
+notes: Fixed 500-char windows, BM25, no routing/expansion/dedupe.
+data:
+  root: data
+chunk:
+  strategy: fixed
+  size: 500
+  overlap: 0
+text:
+  stem: false
+  stopwords: true
+  ngram: 1
+query:
+  strip_scope: false
+  expand: false
+retriever:
+  type: bm25
+  k1: 1.5
+  b: 0.75
+routing:
+  enabled: false
+post:
+  dedupe: false
+rank:
+  k: 5
+abstain:
+  feature: raw_top
+  max_wrongful: 0.10
+eval:
+  ks: [1, 2, 3, 5, 10]
+  primary_k: 5
